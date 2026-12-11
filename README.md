@@ -109,10 +109,10 @@ at 5.0% it is no longer in the top 15.
 | | |
 |---|---|
 | Every row count above, and the four trend numbers | the same |
-| Backfill of 84 days, then transform and checks | 6.51 to 6.64 s (3 runs) |
-| One more day on top | 2.56 to 2.70 s (3 runs) |
-| Report, 12 weekly pages | 0.17 to 0.18 s |
-| `tools/check.sh` | 7 checks passing, 15 unit tests, 31.3 s |
+| Backfill of 84 days, then transform and checks | 5.55 to 5.80 s (3 runs) |
+| One more day on top | 1.93 to 2.41 s (3 runs) |
+| Report, 12 weekly pages | 0.12 to 0.15 s |
+| `tools/check.sh` | 7 checks passing, 15 unit tests, 26.3 s |
 | Report built again | identical to the committed `docs/` |
 
 ![The report page](docs/report.png)
