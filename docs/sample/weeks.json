@@ -1,0 +1,4503 @@
+{
+ "2026-09-14": {
+  "week_start": "2026-09-14",
+  "previous_week": null,
+  "this": {
+   "week_start": "2026-09-14",
+   "postings": 377,
+   "companies": 322,
+   "with_salary": 233,
+   "remote_share": 0.4695,
+   "median_salary_usd": 2868.0
+  },
+  "last": null,
+  "history": [
+   {
+    "week_start": "2026-09-14",
+    "postings": 377,
+    "companies": 322,
+    "with_salary": 233,
+    "remote_share": 0.4695,
+    "median_salary_usd": 2868.0
+   }
+  ],
+  "countries": [
+   {
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "postings": 105,
+    "remote_postings": 48,
+    "median_salary_usd": 3030.0,
+    "postings_prev": null
+   },
+   {
+    "country_code": "CL",
+    "country_name": "Chile",
+    "postings": 64,
+    "remote_postings": 34,
+    "median_salary_usd": 2856.5,
+    "postings_prev": null
+   },
+   {
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "postings": 62,
+    "remote_postings": 30,
+    "median_salary_usd": 2981.0,
+    "postings_prev": null
+   },
+   {
+    "country_code": "CO",
+    "country_name": "Colombia",
+    "postings": 59,
+    "remote_postings": 27,
+    "median_salary_usd": 2803.0,
+    "postings_prev": null
+   },
+   {
+    "country_code": "AR",
+    "country_name": "Argentina",
+    "postings": 48,
+    "remote_postings": 16,
+    "median_salary_usd": 2491.0,
+    "postings_prev": null
+   },
+   {
+    "country_code": "PE",
+    "country_name": "Peru",
+    "postings": 17,
+    "remote_postings": 10,
+    "median_salary_usd": 2501.5,
+    "postings_prev": null
+   },
+   {
+    "country_code": "UY",
+    "country_name": "Uruguay",
+    "postings": 12,
+    "remote_postings": 9,
+    "median_salary_usd": 3529.0,
+    "postings_prev": null
+   },
+   {
+    "country_code": "EC",
+    "country_name": "Ecuador",
+    "postings": 7,
+    "remote_postings": 3,
+    "median_salary_usd": 2105.0,
+    "postings_prev": null
+   },
+   {
+    "country_code": "CR",
+    "country_name": "Costa Rica",
+    "postings": 3,
+    "remote_postings": 0,
+    "median_salary_usd": 3761.5,
+    "postings_prev": null
+   }
+  ],
+  "skills": [
+   {
+    "skill": "Python",
+    "category": "language",
+    "postings": 97,
+    "share": 0.2573,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "JavaScript",
+    "category": "language",
+    "postings": 89,
+    "share": 0.2361,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "AWS",
+    "category": "cloud",
+    "postings": 81,
+    "share": 0.2149,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Java",
+    "category": "language",
+    "postings": 78,
+    "share": 0.2069,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "React",
+    "category": "framework",
+    "postings": 70,
+    "share": 0.1857,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Docker",
+    "category": "tool",
+    "postings": 58,
+    "share": 0.1538,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "jQuery",
+    "category": "framework",
+    "postings": 50,
+    "share": 0.1326,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "TypeScript",
+    "category": "language",
+    "postings": 47,
+    "share": 0.1247,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "LLM",
+    "category": "AI",
+    "postings": 46,
+    "share": 0.122,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "PHP",
+    "category": "language",
+    "postings": 40,
+    "share": 0.1061,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "GCP",
+    "category": "cloud",
+    "postings": 39,
+    "share": 0.1034,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Node.js",
+    "category": "framework",
+    "postings": 39,
+    "share": 0.1034,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "PostgreSQL",
+    "category": "data",
+    "postings": 36,
+    "share": 0.0955,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Angular",
+    "category": "framework",
+    "postings": 34,
+    "share": 0.0902,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Azure",
+    "category": "cloud",
+    "postings": 34,
+    "share": 0.0902,
+    "share_4w_ago": null
+   }
+  ],
+  "movers": [],
+  "salaries": [
+   {
+    "role_family": "data science and ML",
+    "with_salary": 21,
+    "p25": 2850.0,
+    "median": 4028.0,
+    "p75": 4348.0
+   },
+   {
+    "role_family": "data engineering",
+    "with_salary": 23,
+    "p25": 2886.5,
+    "median": 3429.0,
+    "p75": 4046.0
+   },
+   {
+    "role_family": "backend",
+    "with_salary": 50,
+    "p25": 2387.5,
+    "median": 3030.0,
+    "p75": 3923.75
+   },
+   {
+    "role_family": "devops and SRE",
+    "with_salary": 27,
+    "p25": 2499.0,
+    "median": 2884.0,
+    "p75": 4123.5
+   },
+   {
+    "role_family": "full stack",
+    "with_salary": 27,
+    "p25": 2338.0,
+    "median": 2727.0,
+    "p75": 3505.5
+   },
+   {
+    "role_family": "frontend",
+    "with_salary": 41,
+    "p25": 1993.0,
+    "median": 2563.0,
+    "p75": 3236.0
+   },
+   {
+    "role_family": "mobile",
+    "with_salary": 22,
+    "p25": 2071.25,
+    "median": 2531.0,
+    "p75": 3226.75
+   },
+   {
+    "role_family": "QA",
+    "with_salary": 22,
+    "p25": 2000.25,
+    "median": 2481.0,
+    "p75": 2778.75
+   }
+  ],
+  "salary_window_start": "2026-08-24",
+  "seniority": [
+   {
+    "seniority": "junior",
+    "postings": 62,
+    "median": 1420.0
+   },
+   {
+    "seniority": "mid",
+    "postings": 117,
+    "median": 2515.0
+   },
+   {
+    "seniority": "senior",
+    "postings": 142,
+    "median": 3557.5
+   },
+   {
+    "seniority": "lead",
+    "postings": 29,
+    "median": 4240.0
+   },
+   {
+    "seniority": "unknown",
+    "postings": 27,
+    "median": 2345.0
+   }
+  ],
+  "pipeline": {
+   "raw_rows": 388,
+   "rejected": 9,
+   "reposts": 2
+  },
+  "sources": [
+   "sample"
+  ],
+  "last_day": "2026-12-06"
+ },
+ "2026-09-21": {
+  "week_start": "2026-09-21",
+  "previous_week": "2026-09-14",
+  "this": {
+   "week_start": "2026-09-21",
+   "postings": 390,
+   "companies": 329,
+   "with_salary": 230,
+   "remote_share": 0.4359,
+   "median_salary_usd": 2829.0
+  },
+  "last": {
+   "week_start": "2026-09-14",
+   "postings": 377,
+   "companies": 322,
+   "with_salary": 233,
+   "remote_share": 0.4695,
+   "median_salary_usd": 2868.0
+  },
+  "history": [
+   {
+    "week_start": "2026-09-14",
+    "postings": 377,
+    "companies": 322,
+    "with_salary": 233,
+    "remote_share": 0.4695,
+    "median_salary_usd": 2868.0
+   },
+   {
+    "week_start": "2026-09-21",
+    "postings": 390,
+    "companies": 329,
+    "with_salary": 230,
+    "remote_share": 0.4359,
+    "median_salary_usd": 2829.0
+   }
+  ],
+  "countries": [
+   {
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "postings": 113,
+    "remote_postings": 45,
+    "median_salary_usd": 3150.5,
+    "postings_prev": 105
+   },
+   {
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "postings": 68,
+    "remote_postings": 29,
+    "median_salary_usd": 2689.5,
+    "postings_prev": 62
+   },
+   {
+    "country_code": "CL",
+    "country_name": "Chile",
+    "postings": 61,
+    "remote_postings": 25,
+    "median_salary_usd": 2694.0,
+    "postings_prev": 64
+   },
+   {
+    "country_code": "CO",
+    "country_name": "Colombia",
+    "postings": 50,
+    "remote_postings": 20,
+    "median_salary_usd": 2850.0,
+    "postings_prev": 59
+   },
+   {
+    "country_code": "AR",
+    "country_name": "Argentina",
+    "postings": 47,
+    "remote_postings": 23,
+    "median_salary_usd": 2540.5,
+    "postings_prev": 48
+   },
+   {
+    "country_code": "UY",
+    "country_name": "Uruguay",
+    "postings": 16,
+    "remote_postings": 9,
+    "median_salary_usd": 3242.0,
+    "postings_prev": 12
+   },
+   {
+    "country_code": "PE",
+    "country_name": "Peru",
+    "postings": 14,
+    "remote_postings": 6,
+    "median_salary_usd": 2390.0,
+    "postings_prev": 17
+   },
+   {
+    "country_code": "CR",
+    "country_name": "Costa Rica",
+    "postings": 11,
+    "remote_postings": 6,
+    "median_salary_usd": 3340.0,
+    "postings_prev": 3
+   },
+   {
+    "country_code": "EC",
+    "country_name": "Ecuador",
+    "postings": 10,
+    "remote_postings": 7,
+    "median_salary_usd": 2610.0,
+    "postings_prev": 7
+   }
+  ],
+  "skills": [
+   {
+    "skill": "Python",
+    "category": "language",
+    "postings": 105,
+    "share": 0.2692,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "AWS",
+    "category": "cloud",
+    "postings": 91,
+    "share": 0.2333,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "JavaScript",
+    "category": "language",
+    "postings": 84,
+    "share": 0.2154,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "React",
+    "category": "framework",
+    "postings": 76,
+    "share": 0.1949,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Java",
+    "category": "language",
+    "postings": 61,
+    "share": 0.1564,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "LLM",
+    "category": "AI",
+    "postings": 51,
+    "share": 0.1308,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "C#",
+    "category": "language",
+    "postings": 50,
+    "share": 0.1282,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Docker",
+    "category": "tool",
+    "postings": 50,
+    "share": 0.1282,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "TypeScript",
+    "category": "language",
+    "postings": 50,
+    "share": 0.1282,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "jQuery",
+    "category": "framework",
+    "postings": 49,
+    "share": 0.1256,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "PHP",
+    "category": "language",
+    "postings": 42,
+    "share": 0.1077,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "PostgreSQL",
+    "category": "data",
+    "postings": 42,
+    "share": 0.1077,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "GCP",
+    "category": "cloud",
+    "postings": 41,
+    "share": 0.1051,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Node.js",
+    "category": "framework",
+    "postings": 40,
+    "share": 0.1026,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Laravel",
+    "category": "framework",
+    "postings": 39,
+    "share": 0.1,
+    "share_4w_ago": null
+   }
+  ],
+  "movers": [],
+  "salaries": [
+   {
+    "role_family": "data engineering",
+    "with_salary": 52,
+    "p25": 2503.75,
+    "median": 3329.0,
+    "p75": 4074.5
+   },
+   {
+    "role_family": "data science and ML",
+    "with_salary": 44,
+    "p25": 2046.75,
+    "median": 3255.0,
+    "p75": 4262.5
+   },
+   {
+    "role_family": "devops and SRE",
+    "with_salary": 44,
+    "p25": 2483.25,
+    "median": 3177.0,
+    "p75": 4424.75
+   },
+   {
+    "role_family": "mobile",
+    "with_salary": 42,
+    "p25": 2071.25,
+    "median": 3070.5,
+    "p75": 3451.75
+   },
+   {
+    "role_family": "backend",
+    "with_salary": 107,
+    "p25": 2324.5,
+    "median": 3000.0,
+    "p75": 3680.5
+   },
+   {
+    "role_family": "full stack",
+    "with_salary": 64,
+    "p25": 2276.75,
+    "median": 2685.5,
+    "p75": 3500.25
+   },
+   {
+    "role_family": "frontend",
+    "with_salary": 75,
+    "p25": 2051.5,
+    "median": 2515.0,
+    "p75": 3082.0
+   },
+   {
+    "role_family": "QA",
+    "with_salary": 35,
+    "p25": 2015.5,
+    "median": 2411.0,
+    "p75": 2666.0
+   }
+  ],
+  "salary_window_start": "2026-08-31",
+  "seniority": [
+   {
+    "seniority": "junior",
+    "postings": 61,
+    "median": 1445.5
+   },
+   {
+    "seniority": "mid",
+    "postings": 126,
+    "median": 2432.5
+   },
+   {
+    "seniority": "senior",
+    "postings": 133,
+    "median": 3505.0
+   },
+   {
+    "seniority": "lead",
+    "postings": 35,
+    "median": 4926.0
+   },
+   {
+    "seniority": "unknown",
+    "postings": 35,
+    "median": 2589.0
+   }
+  ],
+  "pipeline": {
+   "raw_rows": 406,
+   "rejected": 3,
+   "reposts": 13
+  },
+  "sources": [
+   "sample"
+  ],
+  "last_day": "2026-12-06"
+ },
+ "2026-09-28": {
+  "week_start": "2026-09-28",
+  "previous_week": "2026-09-21",
+  "this": {
+   "week_start": "2026-09-28",
+   "postings": 390,
+   "companies": 311,
+   "with_salary": 249,
+   "remote_share": 0.4231,
+   "median_salary_usd": 2827.0
+  },
+  "last": {
+   "week_start": "2026-09-21",
+   "postings": 390,
+   "companies": 329,
+   "with_salary": 230,
+   "remote_share": 0.4359,
+   "median_salary_usd": 2829.0
+  },
+  "history": [
+   {
+    "week_start": "2026-09-14",
+    "postings": 377,
+    "companies": 322,
+    "with_salary": 233,
+    "remote_share": 0.4695,
+    "median_salary_usd": 2868.0
+   },
+   {
+    "week_start": "2026-09-21",
+    "postings": 390,
+    "companies": 329,
+    "with_salary": 230,
+    "remote_share": 0.4359,
+    "median_salary_usd": 2829.0
+   },
+   {
+    "week_start": "2026-09-28",
+    "postings": 390,
+    "companies": 311,
+    "with_salary": 249,
+    "remote_share": 0.4231,
+    "median_salary_usd": 2827.0
+   }
+  ],
+  "countries": [
+   {
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "postings": 95,
+    "remote_postings": 38,
+    "median_salary_usd": 2667.0,
+    "postings_prev": 113
+   },
+   {
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "postings": 78,
+    "remote_postings": 34,
+    "median_salary_usd": 2760.0,
+    "postings_prev": 68
+   },
+   {
+    "country_code": "CO",
+    "country_name": "Colombia",
+    "postings": 63,
+    "remote_postings": 23,
+    "median_salary_usd": 2603.0,
+    "postings_prev": 50
+   },
+   {
+    "country_code": "CL",
+    "country_name": "Chile",
+    "postings": 61,
+    "remote_postings": 23,
+    "median_salary_usd": 2917.0,
+    "postings_prev": 61
+   },
+   {
+    "country_code": "AR",
+    "country_name": "Argentina",
+    "postings": 34,
+    "remote_postings": 20,
+    "median_salary_usd": 2409.0,
+    "postings_prev": 47
+   },
+   {
+    "country_code": "PE",
+    "country_name": "Peru",
+    "postings": 26,
+    "remote_postings": 12,
+    "median_salary_usd": 3119.5,
+    "postings_prev": 14
+   },
+   {
+    "country_code": "UY",
+    "country_name": "Uruguay",
+    "postings": 15,
+    "remote_postings": 6,
+    "median_salary_usd": 3332.0,
+    "postings_prev": 16
+   },
+   {
+    "country_code": "EC",
+    "country_name": "Ecuador",
+    "postings": 10,
+    "remote_postings": 6,
+    "median_salary_usd": 2790.0,
+    "postings_prev": 10
+   },
+   {
+    "country_code": "CR",
+    "country_name": "Costa Rica",
+    "postings": 8,
+    "remote_postings": 3,
+    "median_salary_usd": 2933.0,
+    "postings_prev": 11
+   }
+  ],
+  "skills": [
+   {
+    "skill": "Python",
+    "category": "language",
+    "postings": 101,
+    "share": 0.259,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "AWS",
+    "category": "cloud",
+    "postings": 94,
+    "share": 0.241,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "JavaScript",
+    "category": "language",
+    "postings": 88,
+    "share": 0.2256,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "React",
+    "category": "framework",
+    "postings": 79,
+    "share": 0.2026,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Java",
+    "category": "language",
+    "postings": 73,
+    "share": 0.1872,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Docker",
+    "category": "tool",
+    "postings": 64,
+    "share": 0.1641,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "TypeScript",
+    "category": "language",
+    "postings": 54,
+    "share": 0.1385,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "LLM",
+    "category": "AI",
+    "postings": 48,
+    "share": 0.1231,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Laravel",
+    "category": "framework",
+    "postings": 44,
+    "share": 0.1128,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "PostgreSQL",
+    "category": "data",
+    "postings": 42,
+    "share": 0.1077,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "GCP",
+    "category": "cloud",
+    "postings": 41,
+    "share": 0.1051,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "jQuery",
+    "category": "framework",
+    "postings": 41,
+    "share": 0.1051,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "C#",
+    "category": "language",
+    "postings": 40,
+    "share": 0.1026,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Node.js",
+    "category": "framework",
+    "postings": 40,
+    "share": 0.1026,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "PHP",
+    "category": "language",
+    "postings": 40,
+    "share": 0.1026,
+    "share_4w_ago": null
+   }
+  ],
+  "movers": [],
+  "salaries": [
+   {
+    "role_family": "devops and SRE",
+    "with_salary": 70,
+    "p25": 2602.0,
+    "median": 3367.5,
+    "p75": 4432.25
+   },
+   {
+    "role_family": "mobile",
+    "with_salary": 63,
+    "p25": 2286.0,
+    "median": 3147.0,
+    "p75": 3724.5
+   },
+   {
+    "role_family": "data engineering",
+    "with_salary": 75,
+    "p25": 2450.0,
+    "median": 3135.0,
+    "p75": 4036.0
+   },
+   {
+    "role_family": "data science and ML",
+    "with_salary": 66,
+    "p25": 2156.25,
+    "median": 3087.5,
+    "p75": 4161.75
+   },
+   {
+    "role_family": "backend",
+    "with_salary": 169,
+    "p25": 2260.0,
+    "median": 2914.0,
+    "p75": 3680.0
+   },
+   {
+    "role_family": "full stack",
+    "with_salary": 106,
+    "p25": 2286.25,
+    "median": 2807.5,
+    "p75": 3510.75
+   },
+   {
+    "role_family": "frontend",
+    "with_salary": 111,
+    "p25": 2031.5,
+    "median": 2457.0,
+    "p75": 3035.5
+   },
+   {
+    "role_family": "QA",
+    "with_salary": 52,
+    "p25": 1918.25,
+    "median": 2355.0,
+    "p75": 2664.0
+   }
+  ],
+  "salary_window_start": "2026-09-07",
+  "seniority": [
+   {
+    "seniority": "junior",
+    "postings": 43,
+    "median": 1355.5
+   },
+   {
+    "seniority": "mid",
+    "postings": 149,
+    "median": 2514.5
+   },
+   {
+    "seniority": "senior",
+    "postings": 112,
+    "median": 3429.5
+   },
+   {
+    "seniority": "lead",
+    "postings": 49,
+    "median": 4651.0
+   },
+   {
+    "seniority": "unknown",
+    "postings": 37,
+    "median": 2561.0
+   }
+  ],
+  "pipeline": {
+   "raw_rows": 416,
+   "rejected": 10,
+   "reposts": 16
+  },
+  "sources": [
+   "sample"
+  ],
+  "last_day": "2026-12-06"
+ },
+ "2026-10-05": {
+  "week_start": "2026-10-05",
+  "previous_week": "2026-09-28",
+  "this": {
+   "week_start": "2026-10-05",
+   "postings": 419,
+   "companies": 351,
+   "with_salary": 260,
+   "remote_share": 0.4678,
+   "median_salary_usd": 2950.5
+  },
+  "last": {
+   "week_start": "2026-09-28",
+   "postings": 390,
+   "companies": 311,
+   "with_salary": 249,
+   "remote_share": 0.4231,
+   "median_salary_usd": 2827.0
+  },
+  "history": [
+   {
+    "week_start": "2026-09-14",
+    "postings": 377,
+    "companies": 322,
+    "with_salary": 233,
+    "remote_share": 0.4695,
+    "median_salary_usd": 2868.0
+   },
+   {
+    "week_start": "2026-09-21",
+    "postings": 390,
+    "companies": 329,
+    "with_salary": 230,
+    "remote_share": 0.4359,
+    "median_salary_usd": 2829.0
+   },
+   {
+    "week_start": "2026-09-28",
+    "postings": 390,
+    "companies": 311,
+    "with_salary": 249,
+    "remote_share": 0.4231,
+    "median_salary_usd": 2827.0
+   },
+   {
+    "week_start": "2026-10-05",
+    "postings": 419,
+    "companies": 351,
+    "with_salary": 260,
+    "remote_share": 0.4678,
+    "median_salary_usd": 2950.5
+   }
+  ],
+  "countries": [
+   {
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "postings": 117,
+    "remote_postings": 45,
+    "median_salary_usd": 2926.0,
+    "postings_prev": 95
+   },
+   {
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "postings": 97,
+    "remote_postings": 47,
+    "median_salary_usd": 2877.0,
+    "postings_prev": 78
+   },
+   {
+    "country_code": "AR",
+    "country_name": "Argentina",
+    "postings": 57,
+    "remote_postings": 26,
+    "median_salary_usd": 2527.5,
+    "postings_prev": 34
+   },
+   {
+    "country_code": "CL",
+    "country_name": "Chile",
+    "postings": 49,
+    "remote_postings": 20,
+    "median_salary_usd": 3517.0,
+    "postings_prev": 61
+   },
+   {
+    "country_code": "CO",
+    "country_name": "Colombia",
+    "postings": 48,
+    "remote_postings": 27,
+    "median_salary_usd": 2882.0,
+    "postings_prev": 63
+   },
+   {
+    "country_code": "PE",
+    "country_name": "Peru",
+    "postings": 20,
+    "remote_postings": 11,
+    "median_salary_usd": 2490.0,
+    "postings_prev": 26
+   },
+   {
+    "country_code": "UY",
+    "country_name": "Uruguay",
+    "postings": 18,
+    "remote_postings": 12,
+    "median_salary_usd": 3198.5,
+    "postings_prev": 15
+   },
+   {
+    "country_code": "EC",
+    "country_name": "Ecuador",
+    "postings": 7,
+    "remote_postings": 5,
+    "median_salary_usd": 2365.0,
+    "postings_prev": 10
+   },
+   {
+    "country_code": "CR",
+    "country_name": "Costa Rica",
+    "postings": 6,
+    "remote_postings": 3,
+    "median_salary_usd": 3187.0,
+    "postings_prev": 8
+   }
+  ],
+  "skills": [
+   {
+    "skill": "Python",
+    "category": "language",
+    "postings": 110,
+    "share": 0.2625,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "JavaScript",
+    "category": "language",
+    "postings": 91,
+    "share": 0.2172,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "AWS",
+    "category": "cloud",
+    "postings": 87,
+    "share": 0.2076,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "React",
+    "category": "framework",
+    "postings": 81,
+    "share": 0.1933,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Docker",
+    "category": "tool",
+    "postings": 79,
+    "share": 0.1885,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "LLM",
+    "category": "AI",
+    "postings": 64,
+    "share": 0.1527,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Java",
+    "category": "language",
+    "postings": 58,
+    "share": 0.1384,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "PHP",
+    "category": "language",
+    "postings": 58,
+    "share": 0.1384,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "TypeScript",
+    "category": "language",
+    "postings": 55,
+    "share": 0.1313,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "PostgreSQL",
+    "category": "data",
+    "postings": 53,
+    "share": 0.1265,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "jQuery",
+    "category": "framework",
+    "postings": 49,
+    "share": 0.1169,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Laravel",
+    "category": "framework",
+    "postings": 48,
+    "share": 0.1146,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "GCP",
+    "category": "cloud",
+    "postings": 45,
+    "share": 0.1074,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "C#",
+    "category": "language",
+    "postings": 39,
+    "share": 0.0931,
+    "share_4w_ago": null
+   },
+   {
+    "skill": "Node.js",
+    "category": "framework",
+    "postings": 39,
+    "share": 0.0931,
+    "share_4w_ago": null
+   }
+  ],
+  "movers": [],
+  "salaries": [
+   {
+    "role_family": "devops and SRE",
+    "with_salary": 92,
+    "p25": 2624.75,
+    "median": 3409.5,
+    "p75": 4273.75
+   },
+   {
+    "role_family": "data science and ML",
+    "with_salary": 91,
+    "p25": 2545.0,
+    "median": 3337.0,
+    "p75": 4295.5
+   },
+   {
+    "role_family": "data engineering",
+    "with_salary": 100,
+    "p25": 2424.75,
+    "median": 3137.0,
+    "p75": 4049.0
+   },
+   {
+    "role_family": "mobile",
+    "with_salary": 82,
+    "p25": 2330.25,
+    "median": 3070.5,
+    "p75": 3697.75
+   },
+   {
+    "role_family": "backend",
+    "with_salary": 231,
+    "p25": 2220.5,
+    "median": 2882.0,
+    "p75": 3660.0
+   },
+   {
+    "role_family": "full stack",
+    "with_salary": 156,
+    "p25": 2265.75,
+    "median": 2855.5,
+    "p75": 3572.0
+   },
+   {
+    "role_family": "frontend",
+    "with_salary": 150,
+    "p25": 1959.75,
+    "median": 2417.5,
+    "p75": 3035.75
+   },
+   {
+    "role_family": "QA",
+    "with_salary": 70,
+    "p25": 1865.5,
+    "median": 2233.5,
+    "p75": 2653.0
+   }
+  ],
+  "salary_window_start": "2026-09-14",
+  "seniority": [
+   {
+    "seniority": "junior",
+    "postings": 74,
+    "median": 1330.0
+   },
+   {
+    "seniority": "mid",
+    "postings": 133,
+    "median": 2446.0
+   },
+   {
+    "seniority": "senior",
+    "postings": 151,
+    "median": 3573.0
+   },
+   {
+    "seniority": "lead",
+    "postings": 29,
+    "median": 5192.5
+   },
+   {
+    "seniority": "unknown",
+    "postings": 32,
+    "median": 3448.0
+   }
+  ],
+  "pipeline": {
+   "raw_rows": 454,
+   "rejected": 11,
+   "reposts": 24
+  },
+  "sources": [
+   "sample"
+  ],
+  "last_day": "2026-12-06"
+ },
+ "2026-10-12": {
+  "week_start": "2026-10-12",
+  "previous_week": "2026-10-05",
+  "this": {
+   "week_start": "2026-10-12",
+   "postings": 442,
+   "companies": 362,
+   "with_salary": 271,
+   "remote_share": 0.414,
+   "median_salary_usd": 2940.0
+  },
+  "last": {
+   "week_start": "2026-10-05",
+   "postings": 419,
+   "companies": 351,
+   "with_salary": 260,
+   "remote_share": 0.4678,
+   "median_salary_usd": 2950.5
+  },
+  "history": [
+   {
+    "week_start": "2026-09-14",
+    "postings": 377,
+    "companies": 322,
+    "with_salary": 233,
+    "remote_share": 0.4695,
+    "median_salary_usd": 2868.0
+   },
+   {
+    "week_start": "2026-09-21",
+    "postings": 390,
+    "companies": 329,
+    "with_salary": 230,
+    "remote_share": 0.4359,
+    "median_salary_usd": 2829.0
+   },
+   {
+    "week_start": "2026-09-28",
+    "postings": 390,
+    "companies": 311,
+    "with_salary": 249,
+    "remote_share": 0.4231,
+    "median_salary_usd": 2827.0
+   },
+   {
+    "week_start": "2026-10-05",
+    "postings": 419,
+    "companies": 351,
+    "with_salary": 260,
+    "remote_share": 0.4678,
+    "median_salary_usd": 2950.5
+   },
+   {
+    "week_start": "2026-10-12",
+    "postings": 442,
+    "companies": 362,
+    "with_salary": 271,
+    "remote_share": 0.414,
+    "median_salary_usd": 2940.0
+   }
+  ],
+  "countries": [
+   {
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "postings": 104,
+    "remote_postings": 44,
+    "median_salary_usd": 3494.0,
+    "postings_prev": 117
+   },
+   {
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "postings": 84,
+    "remote_postings": 34,
+    "median_salary_usd": 2870.0,
+    "postings_prev": 97
+   },
+   {
+    "country_code": "CL",
+    "country_name": "Chile",
+    "postings": 70,
+    "remote_postings": 30,
+    "median_salary_usd": 3046.0,
+    "postings_prev": 49
+   },
+   {
+    "country_code": "AR",
+    "country_name": "Argentina",
+    "postings": 69,
+    "remote_postings": 29,
+    "median_salary_usd": 2889.5,
+    "postings_prev": 57
+   },
+   {
+    "country_code": "CO",
+    "country_name": "Colombia",
+    "postings": 56,
+    "remote_postings": 24,
+    "median_salary_usd": 2384.5,
+    "postings_prev": 48
+   },
+   {
+    "country_code": "PE",
+    "country_name": "Peru",
+    "postings": 28,
+    "remote_postings": 11,
+    "median_salary_usd": 2885.0,
+    "postings_prev": 20
+   },
+   {
+    "country_code": "UY",
+    "country_name": "Uruguay",
+    "postings": 14,
+    "remote_postings": 5,
+    "median_salary_usd": 2555.0,
+    "postings_prev": 18
+   },
+   {
+    "country_code": "EC",
+    "country_name": "Ecuador",
+    "postings": 10,
+    "remote_postings": 4,
+    "median_salary_usd": 3765.0,
+    "postings_prev": 7
+   },
+   {
+    "country_code": "CR",
+    "country_name": "Costa Rica",
+    "postings": 7,
+    "remote_postings": 2,
+    "median_salary_usd": 2732.0,
+    "postings_prev": 6
+   }
+  ],
+  "skills": [
+   {
+    "skill": "Python",
+    "category": "language",
+    "postings": 127,
+    "share": 0.2873,
+    "share_4w_ago": 0.2573
+   },
+   {
+    "skill": "JavaScript",
+    "category": "language",
+    "postings": 102,
+    "share": 0.2308,
+    "share_4w_ago": 0.2361
+   },
+   {
+    "skill": "AWS",
+    "category": "cloud",
+    "postings": 96,
+    "share": 0.2172,
+    "share_4w_ago": 0.2149
+   },
+   {
+    "skill": "React",
+    "category": "framework",
+    "postings": 74,
+    "share": 0.1674,
+    "share_4w_ago": 0.1857
+   },
+   {
+    "skill": "Java",
+    "category": "language",
+    "postings": 70,
+    "share": 0.1584,
+    "share_4w_ago": 0.2069
+   },
+   {
+    "skill": "LLM",
+    "category": "AI",
+    "postings": 70,
+    "share": 0.1584,
+    "share_4w_ago": 0.122
+   },
+   {
+    "skill": "GCP",
+    "category": "cloud",
+    "postings": 58,
+    "share": 0.1312,
+    "share_4w_ago": 0.1034
+   },
+   {
+    "skill": "Docker",
+    "category": "tool",
+    "postings": 54,
+    "share": 0.1222,
+    "share_4w_ago": 0.1538
+   },
+   {
+    "skill": "Laravel",
+    "category": "framework",
+    "postings": 50,
+    "share": 0.1131,
+    "share_4w_ago": 0.0849
+   },
+   {
+    "skill": "Node.js",
+    "category": "framework",
+    "postings": 49,
+    "share": 0.1109,
+    "share_4w_ago": 0.1034
+   },
+   {
+    "skill": "PHP",
+    "category": "language",
+    "postings": 46,
+    "share": 0.1041,
+    "share_4w_ago": 0.1061
+   },
+   {
+    "skill": "SQL",
+    "category": "language",
+    "postings": 46,
+    "share": 0.1041,
+    "share_4w_ago": 0.0769
+   },
+   {
+    "skill": "TypeScript",
+    "category": "language",
+    "postings": 45,
+    "share": 0.1018,
+    "share_4w_ago": 0.1247
+   },
+   {
+    "skill": "PostgreSQL",
+    "category": "data",
+    "postings": 44,
+    "share": 0.0995,
+    "share_4w_ago": 0.0955
+   },
+   {
+    "skill": "C#",
+    "category": "language",
+    "postings": 43,
+    "share": 0.0973,
+    "share_4w_ago": 0.0796
+   }
+  ],
+  "movers": [
+   {
+    "skill": "Java",
+    "share": 0.1584,
+    "share_4w_ago": 0.2069,
+    "change": -0.04849999999999999
+   },
+   {
+    "skill": "jQuery",
+    "share": 0.0905,
+    "share_4w_ago": 0.1326,
+    "change": -0.0421
+   },
+   {
+    "skill": "LLM",
+    "share": 0.1584,
+    "share_4w_ago": 0.122,
+    "change": 0.036400000000000016
+   },
+   {
+    "skill": "Docker",
+    "share": 0.1222,
+    "share_4w_ago": 0.1538,
+    "change": -0.03159999999999999
+   },
+   {
+    "skill": "Python",
+    "share": 0.2873,
+    "share_4w_ago": 0.2573,
+    "change": 0.030000000000000027
+   },
+   {
+    "skill": "Angular",
+    "share": 0.0611,
+    "share_4w_ago": 0.0902,
+    "change": -0.0291
+   }
+  ],
+  "salaries": [
+   {
+    "role_family": "devops and SRE",
+    "with_salary": 89,
+    "p25": 2760.0,
+    "median": 3732.0,
+    "p75": 4560.0
+   },
+   {
+    "role_family": "data science and ML",
+    "with_salary": 99,
+    "p25": 2544.5,
+    "median": 3216.0,
+    "p75": 4172.5
+   },
+   {
+    "role_family": "data engineering",
+    "with_salary": 119,
+    "p25": 2419.5,
+    "median": 3139.0,
+    "p75": 4030.0
+   },
+   {
+    "role_family": "mobile",
+    "with_salary": 84,
+    "p25": 2352.75,
+    "median": 3123.5,
+    "p75": 3730.75
+   },
+   {
+    "role_family": "backend",
+    "with_salary": 236,
+    "p25": 2253.0,
+    "median": 2888.5,
+    "p75": 3681.0
+   },
+   {
+    "role_family": "full stack",
+    "with_salary": 169,
+    "p25": 2192.0,
+    "median": 2789.0,
+    "p75": 3585.0
+   },
+   {
+    "role_family": "frontend",
+    "with_salary": 146,
+    "p25": 1932.25,
+    "median": 2431.0,
+    "p75": 3046.5
+   },
+   {
+    "role_family": "QA",
+    "with_salary": 68,
+    "p25": 1816.5,
+    "median": 2233.5,
+    "p75": 2580.75
+   }
+  ],
+  "salary_window_start": "2026-09-21",
+  "seniority": [
+   {
+    "seniority": "junior",
+    "postings": 67,
+    "median": 1278.0
+   },
+   {
+    "seniority": "mid",
+    "postings": 137,
+    "median": 2536.5
+   },
+   {
+    "seniority": "senior",
+    "postings": 152,
+    "median": 3505.5
+   },
+   {
+    "seniority": "lead",
+    "postings": 50,
+    "median": 4790.0
+   },
+   {
+    "seniority": "unknown",
+    "postings": 36,
+    "median": 3205.0
+   }
+  ],
+  "pipeline": {
+   "raw_rows": 475,
+   "rejected": 8,
+   "reposts": 25
+  },
+  "sources": [
+   "sample"
+  ],
+  "last_day": "2026-12-06"
+ },
+ "2026-10-19": {
+  "week_start": "2026-10-19",
+  "previous_week": "2026-10-12",
+  "this": {
+   "week_start": "2026-10-19",
+   "postings": 418,
+   "companies": 330,
+   "with_salary": 255,
+   "remote_share": 0.4522,
+   "median_salary_usd": 2905.0
+  },
+  "last": {
+   "week_start": "2026-10-12",
+   "postings": 442,
+   "companies": 362,
+   "with_salary": 271,
+   "remote_share": 0.414,
+   "median_salary_usd": 2940.0
+  },
+  "history": [
+   {
+    "week_start": "2026-09-14",
+    "postings": 377,
+    "companies": 322,
+    "with_salary": 233,
+    "remote_share": 0.4695,
+    "median_salary_usd": 2868.0
+   },
+   {
+    "week_start": "2026-09-21",
+    "postings": 390,
+    "companies": 329,
+    "with_salary": 230,
+    "remote_share": 0.4359,
+    "median_salary_usd": 2829.0
+   },
+   {
+    "week_start": "2026-09-28",
+    "postings": 390,
+    "companies": 311,
+    "with_salary": 249,
+    "remote_share": 0.4231,
+    "median_salary_usd": 2827.0
+   },
+   {
+    "week_start": "2026-10-05",
+    "postings": 419,
+    "companies": 351,
+    "with_salary": 260,
+    "remote_share": 0.4678,
+    "median_salary_usd": 2950.5
+   },
+   {
+    "week_start": "2026-10-12",
+    "postings": 442,
+    "companies": 362,
+    "with_salary": 271,
+    "remote_share": 0.414,
+    "median_salary_usd": 2940.0
+   },
+   {
+    "week_start": "2026-10-19",
+    "postings": 418,
+    "companies": 330,
+    "with_salary": 255,
+    "remote_share": 0.4522,
+    "median_salary_usd": 2905.0
+   }
+  ],
+  "countries": [
+   {
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "postings": 98,
+    "remote_postings": 43,
+    "median_salary_usd": 2908.0,
+    "postings_prev": 84
+   },
+   {
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "postings": 88,
+    "remote_postings": 32,
+    "median_salary_usd": 2885.0,
+    "postings_prev": 104
+   },
+   {
+    "country_code": "CL",
+    "country_name": "Chile",
+    "postings": 74,
+    "remote_postings": 42,
+    "median_salary_usd": 3392.0,
+    "postings_prev": 70
+   },
+   {
+    "country_code": "CO",
+    "country_name": "Colombia",
+    "postings": 58,
+    "remote_postings": 27,
+    "median_salary_usd": 2740.0,
+    "postings_prev": 56
+   },
+   {
+    "country_code": "AR",
+    "country_name": "Argentina",
+    "postings": 37,
+    "remote_postings": 18,
+    "median_salary_usd": 2316.0,
+    "postings_prev": 69
+   },
+   {
+    "country_code": "UY",
+    "country_name": "Uruguay",
+    "postings": 23,
+    "remote_postings": 10,
+    "median_salary_usd": 3226.0,
+    "postings_prev": 14
+   },
+   {
+    "country_code": "PE",
+    "country_name": "Peru",
+    "postings": 21,
+    "remote_postings": 5,
+    "median_salary_usd": 2691.0,
+    "postings_prev": 28
+   },
+   {
+    "country_code": "CR",
+    "country_name": "Costa Rica",
+    "postings": 15,
+    "remote_postings": 10,
+    "median_salary_usd": 2762.0,
+    "postings_prev": 7
+   },
+   {
+    "country_code": "EC",
+    "country_name": "Ecuador",
+    "postings": 4,
+    "remote_postings": 2,
+    "median_salary_usd": 2855.0,
+    "postings_prev": 10
+   }
+  ],
+  "skills": [
+   {
+    "skill": "Python",
+    "category": "language",
+    "postings": 125,
+    "share": 0.299,
+    "share_4w_ago": 0.2692
+   },
+   {
+    "skill": "JavaScript",
+    "category": "language",
+    "postings": 100,
+    "share": 0.2392,
+    "share_4w_ago": 0.2154
+   },
+   {
+    "skill": "AWS",
+    "category": "cloud",
+    "postings": 88,
+    "share": 0.2105,
+    "share_4w_ago": 0.2333
+   },
+   {
+    "skill": "Java",
+    "category": "language",
+    "postings": 82,
+    "share": 0.1962,
+    "share_4w_ago": 0.1564
+   },
+   {
+    "skill": "React",
+    "category": "framework",
+    "postings": 81,
+    "share": 0.1938,
+    "share_4w_ago": 0.1949
+   },
+   {
+    "skill": "Docker",
+    "category": "tool",
+    "postings": 63,
+    "share": 0.1507,
+    "share_4w_ago": 0.1282
+   },
+   {
+    "skill": "LLM",
+    "category": "AI",
+    "postings": 62,
+    "share": 0.1483,
+    "share_4w_ago": 0.1308
+   },
+   {
+    "skill": "C#",
+    "category": "language",
+    "postings": 46,
+    "share": 0.11,
+    "share_4w_ago": 0.1282
+   },
+   {
+    "skill": "PHP",
+    "category": "language",
+    "postings": 46,
+    "share": 0.11,
+    "share_4w_ago": 0.1077
+   },
+   {
+    "skill": "PostgreSQL",
+    "category": "data",
+    "postings": 46,
+    "share": 0.11,
+    "share_4w_ago": 0.1077
+   },
+   {
+    "skill": "GCP",
+    "category": "cloud",
+    "postings": 45,
+    "share": 0.1077,
+    "share_4w_ago": 0.1051
+   },
+   {
+    "skill": "Laravel",
+    "category": "framework",
+    "postings": 43,
+    "share": 0.1029,
+    "share_4w_ago": 0.1
+   },
+   {
+    "skill": "TypeScript",
+    "category": "language",
+    "postings": 43,
+    "share": 0.1029,
+    "share_4w_ago": 0.1282
+   },
+   {
+    "skill": "Node.js",
+    "category": "framework",
+    "postings": 42,
+    "share": 0.1005,
+    "share_4w_ago": 0.1026
+   },
+   {
+    "skill": "Azure",
+    "category": "cloud",
+    "postings": 38,
+    "share": 0.0909,
+    "share_4w_ago": 0.0744
+   }
+  ],
+  "movers": [
+   {
+    "skill": "jQuery",
+    "share": 0.0789,
+    "share_4w_ago": 0.1256,
+    "change": -0.04669999999999999
+   },
+   {
+    "skill": "Java",
+    "share": 0.1962,
+    "share_4w_ago": 0.1564,
+    "change": 0.0398
+   },
+   {
+    "skill": "Django",
+    "share": 0.0359,
+    "share_4w_ago": 0.0692,
+    "change": -0.033299999999999996
+   },
+   {
+    "skill": "Python",
+    "share": 0.299,
+    "share_4w_ago": 0.2692,
+    "change": 0.029799999999999993
+   },
+   {
+    "skill": "TypeScript",
+    "share": 0.1029,
+    "share_4w_ago": 0.1282,
+    "change": -0.025300000000000003
+   },
+   {
+    "skill": "JavaScript",
+    "share": 0.2392,
+    "share_4w_ago": 0.2154,
+    "change": 0.023799999999999988
+   }
+  ],
+  "salaries": [
+   {
+    "role_family": "devops and SRE",
+    "with_salary": 85,
+    "p25": 2732.0,
+    "median": 3561.0,
+    "p75": 4357.0
+   },
+   {
+    "role_family": "data science and ML",
+    "with_salary": 100,
+    "p25": 2691.5,
+    "median": 3352.5,
+    "p75": 4721.25
+   },
+   {
+    "role_family": "data engineering",
+    "with_salary": 121,
+    "p25": 2430.0,
+    "median": 3085.0,
+    "p75": 4001.0
+   },
+   {
+    "role_family": "full stack",
+    "with_salary": 175,
+    "p25": 2206.5,
+    "median": 2935.0,
+    "p75": 3692.0
+   },
+   {
+    "role_family": "backend",
+    "with_salary": 234,
+    "p25": 2380.75,
+    "median": 2888.5,
+    "p75": 3755.0
+   },
+   {
+    "role_family": "mobile",
+    "with_salary": 88,
+    "p25": 2296.25,
+    "median": 2827.5,
+    "p75": 3581.0
+   },
+   {
+    "role_family": "frontend",
+    "with_salary": 149,
+    "p25": 1949.0,
+    "median": 2469.0,
+    "p75": 3161.0
+   },
+   {
+    "role_family": "QA",
+    "with_salary": 83,
+    "p25": 1719.5,
+    "median": 2245.0,
+    "p75": 2642.0
+   }
+  ],
+  "salary_window_start": "2026-09-28",
+  "seniority": [
+   {
+    "seniority": "junior",
+    "postings": 60,
+    "median": 1390.5
+   },
+   {
+    "seniority": "mid",
+    "postings": 115,
+    "median": 2454.0
+   },
+   {
+    "seniority": "senior",
+    "postings": 159,
+    "median": 3587.5
+   },
+   {
+    "seniority": "lead",
+    "postings": 51,
+    "median": 4844.0
+   },
+   {
+    "seniority": "unknown",
+    "postings": 33,
+    "median": 2936.0
+   }
+  ],
+  "pipeline": {
+   "raw_rows": 454,
+   "rejected": 4,
+   "reposts": 32
+  },
+  "sources": [
+   "sample"
+  ],
+  "last_day": "2026-12-06"
+ },
+ "2026-10-26": {
+  "week_start": "2026-10-26",
+  "previous_week": "2026-10-19",
+  "this": {
+   "week_start": "2026-10-26",
+   "postings": 443,
+   "companies": 346,
+   "with_salary": 281,
+   "remote_share": 0.4582,
+   "median_salary_usd": 2879.0
+  },
+  "last": {
+   "week_start": "2026-10-19",
+   "postings": 418,
+   "companies": 330,
+   "with_salary": 255,
+   "remote_share": 0.4522,
+   "median_salary_usd": 2905.0
+  },
+  "history": [
+   {
+    "week_start": "2026-09-14",
+    "postings": 377,
+    "companies": 322,
+    "with_salary": 233,
+    "remote_share": 0.4695,
+    "median_salary_usd": 2868.0
+   },
+   {
+    "week_start": "2026-09-21",
+    "postings": 390,
+    "companies": 329,
+    "with_salary": 230,
+    "remote_share": 0.4359,
+    "median_salary_usd": 2829.0
+   },
+   {
+    "week_start": "2026-09-28",
+    "postings": 390,
+    "companies": 311,
+    "with_salary": 249,
+    "remote_share": 0.4231,
+    "median_salary_usd": 2827.0
+   },
+   {
+    "week_start": "2026-10-05",
+    "postings": 419,
+    "companies": 351,
+    "with_salary": 260,
+    "remote_share": 0.4678,
+    "median_salary_usd": 2950.5
+   },
+   {
+    "week_start": "2026-10-12",
+    "postings": 442,
+    "companies": 362,
+    "with_salary": 271,
+    "remote_share": 0.414,
+    "median_salary_usd": 2940.0
+   },
+   {
+    "week_start": "2026-10-19",
+    "postings": 418,
+    "companies": 330,
+    "with_salary": 255,
+    "remote_share": 0.4522,
+    "median_salary_usd": 2905.0
+   },
+   {
+    "week_start": "2026-10-26",
+    "postings": 443,
+    "companies": 346,
+    "with_salary": 281,
+    "remote_share": 0.4582,
+    "median_salary_usd": 2879.0
+   }
+  ],
+  "countries": [
+   {
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "postings": 124,
+    "remote_postings": 53,
+    "median_salary_usd": 2845.0,
+    "postings_prev": 88
+   },
+   {
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "postings": 84,
+    "remote_postings": 44,
+    "median_salary_usd": 3135.0,
+    "postings_prev": 98
+   },
+   {
+    "country_code": "CO",
+    "country_name": "Colombia",
+    "postings": 69,
+    "remote_postings": 29,
+    "median_salary_usd": 2404.0,
+    "postings_prev": 58
+   },
+   {
+    "country_code": "CL",
+    "country_name": "Chile",
+    "postings": 64,
+    "remote_postings": 33,
+    "median_salary_usd": 2926.5,
+    "postings_prev": 74
+   },
+   {
+    "country_code": "AR",
+    "country_name": "Argentina",
+    "postings": 47,
+    "remote_postings": 22,
+    "median_salary_usd": 2880.0,
+    "postings_prev": 37
+   },
+   {
+    "country_code": "PE",
+    "country_name": "Peru",
+    "postings": 18,
+    "remote_postings": 3,
+    "median_salary_usd": 2080.0,
+    "postings_prev": 21
+   },
+   {
+    "country_code": "UY",
+    "country_name": "Uruguay",
+    "postings": 18,
+    "remote_postings": 11,
+    "median_salary_usd": 4395.0,
+    "postings_prev": 23
+   },
+   {
+    "country_code": "EC",
+    "country_name": "Ecuador",
+    "postings": 12,
+    "remote_postings": 3,
+    "median_salary_usd": 3009.5,
+    "postings_prev": 4
+   },
+   {
+    "country_code": "CR",
+    "country_name": "Costa Rica",
+    "postings": 7,
+    "remote_postings": 5,
+    "median_salary_usd": 3837.5,
+    "postings_prev": 15
+   }
+  ],
+  "skills": [
+   {
+    "skill": "Python",
+    "category": "language",
+    "postings": 121,
+    "share": 0.2731,
+    "share_4w_ago": 0.259
+   },
+   {
+    "skill": "JavaScript",
+    "category": "language",
+    "postings": 107,
+    "share": 0.2415,
+    "share_4w_ago": 0.2256
+   },
+   {
+    "skill": "AWS",
+    "category": "cloud",
+    "postings": 96,
+    "share": 0.2167,
+    "share_4w_ago": 0.241
+   },
+   {
+    "skill": "React",
+    "category": "framework",
+    "postings": 83,
+    "share": 0.1874,
+    "share_4w_ago": 0.2026
+   },
+   {
+    "skill": "LLM",
+    "category": "AI",
+    "postings": 81,
+    "share": 0.1828,
+    "share_4w_ago": 0.1231
+   },
+   {
+    "skill": "Java",
+    "category": "language",
+    "postings": 76,
+    "share": 0.1716,
+    "share_4w_ago": 0.1872
+   },
+   {
+    "skill": "TypeScript",
+    "category": "language",
+    "postings": 66,
+    "share": 0.149,
+    "share_4w_ago": 0.1385
+   },
+   {
+    "skill": "GCP",
+    "category": "cloud",
+    "postings": 58,
+    "share": 0.1309,
+    "share_4w_ago": 0.1051
+   },
+   {
+    "skill": "Node.js",
+    "category": "framework",
+    "postings": 57,
+    "share": 0.1287,
+    "share_4w_ago": 0.1026
+   },
+   {
+    "skill": "Docker",
+    "category": "tool",
+    "postings": 53,
+    "share": 0.1196,
+    "share_4w_ago": 0.1641
+   },
+   {
+    "skill": "PostgreSQL",
+    "category": "data",
+    "postings": 51,
+    "share": 0.1151,
+    "share_4w_ago": 0.1077
+   },
+   {
+    "skill": "PHP",
+    "category": "language",
+    "postings": 49,
+    "share": 0.1106,
+    "share_4w_ago": 0.1026
+   },
+   {
+    "skill": "C#",
+    "category": "language",
+    "postings": 47,
+    "share": 0.1061,
+    "share_4w_ago": 0.1026
+   },
+   {
+    "skill": "Azure",
+    "category": "cloud",
+    "postings": 40,
+    "share": 0.0903,
+    "share_4w_ago": 0.0872
+   },
+   {
+    "skill": "Laravel",
+    "category": "framework",
+    "postings": 39,
+    "share": 0.088,
+    "share_4w_ago": 0.1128
+   }
+  ],
+  "movers": [
+   {
+    "skill": "LLM",
+    "share": 0.1828,
+    "share_4w_ago": 0.1231,
+    "change": 0.05969999999999999
+   },
+   {
+    "skill": "Docker",
+    "share": 0.1196,
+    "share_4w_ago": 0.1641,
+    "change": -0.0445
+   },
+   {
+    "skill": "jQuery",
+    "share": 0.0609,
+    "share_4w_ago": 0.1051,
+    "change": -0.044199999999999996
+   },
+   {
+    "skill": "Kubernetes",
+    "share": 0.0339,
+    "share_4w_ago": 0.0615,
+    "change": -0.0276
+   },
+   {
+    "skill": "Node.js",
+    "share": 0.1287,
+    "share_4w_ago": 0.1026,
+    "change": 0.026100000000000012
+   },
+   {
+    "skill": "GCP",
+    "share": 0.1309,
+    "share_4w_ago": 0.1051,
+    "change": 0.02579999999999999
+   }
+  ],
+  "salaries": [
+   {
+    "role_family": "devops and SRE",
+    "with_salary": 88,
+    "p25": 2619.25,
+    "median": 3729.0,
+    "p75": 4333.75
+   },
+   {
+    "role_family": "data science and ML",
+    "with_salary": 112,
+    "p25": 2735.25,
+    "median": 3449.0,
+    "p75": 4571.0
+   },
+   {
+    "role_family": "data engineering",
+    "with_salary": 129,
+    "p25": 2490.0,
+    "median": 3203.0,
+    "p75": 4213.0
+   },
+   {
+    "role_family": "backend",
+    "with_salary": 238,
+    "p25": 2294.0,
+    "median": 2945.5,
+    "p75": 3700.25
+   },
+   {
+    "role_family": "full stack",
+    "with_salary": 169,
+    "p25": 2192.0,
+    "median": 2905.0,
+    "p75": 3689.0
+   },
+   {
+    "role_family": "mobile",
+    "with_salary": 95,
+    "p25": 2290.5,
+    "median": 2729.0,
+    "p75": 3410.5
+   },
+   {
+    "role_family": "frontend",
+    "with_salary": 150,
+    "p25": 1890.5,
+    "median": 2497.5,
+    "p75": 3230.0
+   },
+   {
+    "role_family": "QA",
+    "with_salary": 86,
+    "p25": 1644.0,
+    "median": 2241.0,
+    "p75": 2620.0
+   }
+  ],
+  "salary_window_start": "2026-10-05",
+  "seniority": [
+   {
+    "seniority": "junior",
+    "postings": 79,
+    "median": 1399.5
+   },
+   {
+    "seniority": "mid",
+    "postings": 137,
+    "median": 2544.0
+   },
+   {
+    "seniority": "senior",
+    "postings": 162,
+    "median": 3556.0
+   },
+   {
+    "seniority": "lead",
+    "postings": 40,
+    "median": 4935.0
+   },
+   {
+    "seniority": "unknown",
+    "postings": 25,
+    "median": 2545.0
+   }
+  ],
+  "pipeline": {
+   "raw_rows": 469,
+   "rejected": 4,
+   "reposts": 22
+  },
+  "sources": [
+   "sample"
+  ],
+  "last_day": "2026-12-06"
+ },
+ "2026-11-02": {
+  "week_start": "2026-11-02",
+  "previous_week": "2026-10-26",
+  "this": {
+   "week_start": "2026-11-02",
+   "postings": 430,
+   "companies": 346,
+   "with_salary": 271,
+   "remote_share": 0.4581,
+   "median_salary_usd": 2935.0
+  },
+  "last": {
+   "week_start": "2026-10-26",
+   "postings": 443,
+   "companies": 346,
+   "with_salary": 281,
+   "remote_share": 0.4582,
+   "median_salary_usd": 2879.0
+  },
+  "history": [
+   {
+    "week_start": "2026-09-14",
+    "postings": 377,
+    "companies": 322,
+    "with_salary": 233,
+    "remote_share": 0.4695,
+    "median_salary_usd": 2868.0
+   },
+   {
+    "week_start": "2026-09-21",
+    "postings": 390,
+    "companies": 329,
+    "with_salary": 230,
+    "remote_share": 0.4359,
+    "median_salary_usd": 2829.0
+   },
+   {
+    "week_start": "2026-09-28",
+    "postings": 390,
+    "companies": 311,
+    "with_salary": 249,
+    "remote_share": 0.4231,
+    "median_salary_usd": 2827.0
+   },
+   {
+    "week_start": "2026-10-05",
+    "postings": 419,
+    "companies": 351,
+    "with_salary": 260,
+    "remote_share": 0.4678,
+    "median_salary_usd": 2950.5
+   },
+   {
+    "week_start": "2026-10-12",
+    "postings": 442,
+    "companies": 362,
+    "with_salary": 271,
+    "remote_share": 0.414,
+    "median_salary_usd": 2940.0
+   },
+   {
+    "week_start": "2026-10-19",
+    "postings": 418,
+    "companies": 330,
+    "with_salary": 255,
+    "remote_share": 0.4522,
+    "median_salary_usd": 2905.0
+   },
+   {
+    "week_start": "2026-10-26",
+    "postings": 443,
+    "companies": 346,
+    "with_salary": 281,
+    "remote_share": 0.4582,
+    "median_salary_usd": 2879.0
+   },
+   {
+    "week_start": "2026-11-02",
+    "postings": 430,
+    "companies": 346,
+    "with_salary": 271,
+    "remote_share": 0.4581,
+    "median_salary_usd": 2935.0
+   }
+  ],
+  "countries": [
+   {
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "postings": 114,
+    "remote_postings": 48,
+    "median_salary_usd": 2903.5,
+    "postings_prev": 124
+   },
+   {
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "postings": 93,
+    "remote_postings": 33,
+    "median_salary_usd": 3070.0,
+    "postings_prev": 84
+   },
+   {
+    "country_code": "CO",
+    "country_name": "Colombia",
+    "postings": 63,
+    "remote_postings": 30,
+    "median_salary_usd": 3148.0,
+    "postings_prev": 69
+   },
+   {
+    "country_code": "CL",
+    "country_name": "Chile",
+    "postings": 56,
+    "remote_postings": 28,
+    "median_salary_usd": 2945.5,
+    "postings_prev": 64
+   },
+   {
+    "country_code": "AR",
+    "country_name": "Argentina",
+    "postings": 47,
+    "remote_postings": 30,
+    "median_salary_usd": 2625.0,
+    "postings_prev": 47
+   },
+   {
+    "country_code": "PE",
+    "country_name": "Peru",
+    "postings": 22,
+    "remote_postings": 15,
+    "median_salary_usd": 2584.0,
+    "postings_prev": 18
+   },
+   {
+    "country_code": "EC",
+    "country_name": "Ecuador",
+    "postings": 16,
+    "remote_postings": 5,
+    "median_salary_usd": 3006.0,
+    "postings_prev": 12
+   },
+   {
+    "country_code": "UY",
+    "country_name": "Uruguay",
+    "postings": 12,
+    "remote_postings": 5,
+    "median_salary_usd": 3560.0,
+    "postings_prev": 18
+   },
+   {
+    "country_code": "CR",
+    "country_name": "Costa Rica",
+    "postings": 7,
+    "remote_postings": 3,
+    "median_salary_usd": 2490.0,
+    "postings_prev": 7
+   }
+  ],
+  "skills": [
+   {
+    "skill": "AWS",
+    "category": "cloud",
+    "postings": 117,
+    "share": 0.2721,
+    "share_4w_ago": 0.2076
+   },
+   {
+    "skill": "Python",
+    "category": "language",
+    "postings": 117,
+    "share": 0.2721,
+    "share_4w_ago": 0.2625
+   },
+   {
+    "skill": "JavaScript",
+    "category": "language",
+    "postings": 95,
+    "share": 0.2209,
+    "share_4w_ago": 0.2172
+   },
+   {
+    "skill": "LLM",
+    "category": "AI",
+    "postings": 91,
+    "share": 0.2116,
+    "share_4w_ago": 0.1527
+   },
+   {
+    "skill": "React",
+    "category": "framework",
+    "postings": 73,
+    "share": 0.1698,
+    "share_4w_ago": 0.1933
+   },
+   {
+    "skill": "Java",
+    "category": "language",
+    "postings": 72,
+    "share": 0.1674,
+    "share_4w_ago": 0.1384
+   },
+   {
+    "skill": "TypeScript",
+    "category": "language",
+    "postings": 67,
+    "share": 0.1558,
+    "share_4w_ago": 0.1313
+   },
+   {
+    "skill": "Docker",
+    "category": "tool",
+    "postings": 62,
+    "share": 0.1442,
+    "share_4w_ago": 0.1885
+   },
+   {
+    "skill": "GCP",
+    "category": "cloud",
+    "postings": 61,
+    "share": 0.1419,
+    "share_4w_ago": 0.1074
+   },
+   {
+    "skill": "Laravel",
+    "category": "framework",
+    "postings": 52,
+    "share": 0.1209,
+    "share_4w_ago": 0.1146
+   },
+   {
+    "skill": "PHP",
+    "category": "language",
+    "postings": 47,
+    "share": 0.1093,
+    "share_4w_ago": 0.1384
+   },
+   {
+    "skill": "Node.js",
+    "category": "framework",
+    "postings": 42,
+    "share": 0.0977,
+    "share_4w_ago": 0.0931
+   },
+   {
+    "skill": "PostgreSQL",
+    "category": "data",
+    "postings": 41,
+    "share": 0.0953,
+    "share_4w_ago": 0.1265
+   },
+   {
+    "skill": "C#",
+    "category": "language",
+    "postings": 40,
+    "share": 0.093,
+    "share_4w_ago": 0.0931
+   },
+   {
+    "skill": "jQuery",
+    "category": "framework",
+    "postings": 36,
+    "share": 0.0837,
+    "share_4w_ago": 0.1169
+   }
+  ],
+  "movers": [
+   {
+    "skill": "AWS",
+    "share": 0.2721,
+    "share_4w_ago": 0.2076,
+    "change": 0.0645
+   },
+   {
+    "skill": "LLM",
+    "share": 0.2116,
+    "share_4w_ago": 0.1527,
+    "change": 0.05890000000000001
+   },
+   {
+    "skill": "Docker",
+    "share": 0.1442,
+    "share_4w_ago": 0.1885,
+    "change": -0.044300000000000006
+   },
+   {
+    "skill": "GCP",
+    "share": 0.1419,
+    "share_4w_ago": 0.1074,
+    "change": 0.0345
+   },
+   {
+    "skill": "jQuery",
+    "share": 0.0837,
+    "share_4w_ago": 0.1169,
+    "change": -0.03320000000000001
+   },
+   {
+    "skill": "PostgreSQL",
+    "share": 0.0953,
+    "share_4w_ago": 0.1265,
+    "change": -0.031200000000000006
+   }
+  ],
+  "salaries": [
+   {
+    "role_family": "devops and SRE",
+    "with_salary": 96,
+    "p25": 2714.25,
+    "median": 3973.5,
+    "p75": 4501.25
+   },
+   {
+    "role_family": "data science and ML",
+    "with_salary": 114,
+    "p25": 2645.5,
+    "median": 3335.0,
+    "p75": 4530.0
+   },
+   {
+    "role_family": "data engineering",
+    "with_salary": 137,
+    "p25": 2494.0,
+    "median": 3290.0,
+    "p75": 4263.0
+   },
+   {
+    "role_family": "backend",
+    "with_salary": 234,
+    "p25": 2327.75,
+    "median": 2953.5,
+    "p75": 3738.25
+   },
+   {
+    "role_family": "full stack",
+    "with_salary": 159,
+    "p25": 2070.5,
+    "median": 2870.0,
+    "p75": 3501.0
+   },
+   {
+    "role_family": "mobile",
+    "with_salary": 99,
+    "p25": 2219.5,
+    "median": 2700.0,
+    "p75": 3410.5
+   },
+   {
+    "role_family": "frontend",
+    "with_salary": 145,
+    "p25": 2020.0,
+    "median": 2540.0,
+    "p75": 3316.0
+   },
+   {
+    "role_family": "QA",
+    "with_salary": 94,
+    "p25": 1600.75,
+    "median": 2268.5,
+    "p75": 2645.0
+   }
+  ],
+  "salary_window_start": "2026-10-12",
+  "seniority": [
+   {
+    "seniority": "junior",
+    "postings": 72,
+    "median": 1286.0
+   },
+   {
+    "seniority": "mid",
+    "postings": 138,
+    "median": 2434.5
+   },
+   {
+    "seniority": "senior",
+    "postings": 147,
+    "median": 3544.0
+   },
+   {
+    "seniority": "lead",
+    "postings": 42,
+    "median": 4520.0
+   },
+   {
+    "seniority": "unknown",
+    "postings": 31,
+    "median": 3605.0
+   }
+  ],
+  "pipeline": {
+   "raw_rows": 461,
+   "rejected": 3,
+   "reposts": 28
+  },
+  "sources": [
+   "sample"
+  ],
+  "last_day": "2026-12-06"
+ },
+ "2026-11-09": {
+  "week_start": "2026-11-09",
+  "previous_week": "2026-11-02",
+  "this": {
+   "week_start": "2026-11-09",
+   "postings": 480,
+   "companies": 391,
+   "with_salary": 287,
+   "remote_share": 0.4604,
+   "median_salary_usd": 2805.0
+  },
+  "last": {
+   "week_start": "2026-11-02",
+   "postings": 430,
+   "companies": 346,
+   "with_salary": 271,
+   "remote_share": 0.4581,
+   "median_salary_usd": 2935.0
+  },
+  "history": [
+   {
+    "week_start": "2026-09-14",
+    "postings": 377,
+    "companies": 322,
+    "with_salary": 233,
+    "remote_share": 0.4695,
+    "median_salary_usd": 2868.0
+   },
+   {
+    "week_start": "2026-09-21",
+    "postings": 390,
+    "companies": 329,
+    "with_salary": 230,
+    "remote_share": 0.4359,
+    "median_salary_usd": 2829.0
+   },
+   {
+    "week_start": "2026-09-28",
+    "postings": 390,
+    "companies": 311,
+    "with_salary": 249,
+    "remote_share": 0.4231,
+    "median_salary_usd": 2827.0
+   },
+   {
+    "week_start": "2026-10-05",
+    "postings": 419,
+    "companies": 351,
+    "with_salary": 260,
+    "remote_share": 0.4678,
+    "median_salary_usd": 2950.5
+   },
+   {
+    "week_start": "2026-10-12",
+    "postings": 442,
+    "companies": 362,
+    "with_salary": 271,
+    "remote_share": 0.414,
+    "median_salary_usd": 2940.0
+   },
+   {
+    "week_start": "2026-10-19",
+    "postings": 418,
+    "companies": 330,
+    "with_salary": 255,
+    "remote_share": 0.4522,
+    "median_salary_usd": 2905.0
+   },
+   {
+    "week_start": "2026-10-26",
+    "postings": 443,
+    "companies": 346,
+    "with_salary": 281,
+    "remote_share": 0.4582,
+    "median_salary_usd": 2879.0
+   },
+   {
+    "week_start": "2026-11-02",
+    "postings": 430,
+    "companies": 346,
+    "with_salary": 271,
+    "remote_share": 0.4581,
+    "median_salary_usd": 2935.0
+   },
+   {
+    "week_start": "2026-11-09",
+    "postings": 480,
+    "companies": 391,
+    "with_salary": 287,
+    "remote_share": 0.4604,
+    "median_salary_usd": 2805.0
+   }
+  ],
+  "countries": [
+   {
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "postings": 117,
+    "remote_postings": 59,
+    "median_salary_usd": 2810.0,
+    "postings_prev": 114
+   },
+   {
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "postings": 113,
+    "remote_postings": 50,
+    "median_salary_usd": 3063.0,
+    "postings_prev": 93
+   },
+   {
+    "country_code": "CL",
+    "country_name": "Chile",
+    "postings": 75,
+    "remote_postings": 35,
+    "median_salary_usd": 2626.0,
+    "postings_prev": 56
+   },
+   {
+    "country_code": "CO",
+    "country_name": "Colombia",
+    "postings": 74,
+    "remote_postings": 32,
+    "median_salary_usd": 2769.0,
+    "postings_prev": 63
+   },
+   {
+    "country_code": "AR",
+    "country_name": "Argentina",
+    "postings": 47,
+    "remote_postings": 22,
+    "median_salary_usd": 2294.0,
+    "postings_prev": 47
+   },
+   {
+    "country_code": "PE",
+    "country_name": "Peru",
+    "postings": 20,
+    "remote_postings": 12,
+    "median_salary_usd": 2680.0,
+    "postings_prev": 22
+   },
+   {
+    "country_code": "UY",
+    "country_name": "Uruguay",
+    "postings": 16,
+    "remote_postings": 6,
+    "median_salary_usd": 2765.0,
+    "postings_prev": 12
+   },
+   {
+    "country_code": "CR",
+    "country_name": "Costa Rica",
+    "postings": 10,
+    "remote_postings": 3,
+    "median_salary_usd": 3781.5,
+    "postings_prev": 7
+   },
+   {
+    "country_code": "EC",
+    "country_name": "Ecuador",
+    "postings": 8,
+    "remote_postings": 2,
+    "median_salary_usd": 2905.0,
+    "postings_prev": 16
+   }
+  ],
+  "skills": [
+   {
+    "skill": "Python",
+    "category": "language",
+    "postings": 130,
+    "share": 0.2708,
+    "share_4w_ago": 0.2873
+   },
+   {
+    "skill": "AWS",
+    "category": "cloud",
+    "postings": 120,
+    "share": 0.25,
+    "share_4w_ago": 0.2172
+   },
+   {
+    "skill": "React",
+    "category": "framework",
+    "postings": 95,
+    "share": 0.1979,
+    "share_4w_ago": 0.1674
+   },
+   {
+    "skill": "JavaScript",
+    "category": "language",
+    "postings": 94,
+    "share": 0.1958,
+    "share_4w_ago": 0.2308
+   },
+   {
+    "skill": "LLM",
+    "category": "AI",
+    "postings": 94,
+    "share": 0.1958,
+    "share_4w_ago": 0.1584
+   },
+   {
+    "skill": "Java",
+    "category": "language",
+    "postings": 86,
+    "share": 0.1792,
+    "share_4w_ago": 0.1584
+   },
+   {
+    "skill": "Docker",
+    "category": "tool",
+    "postings": 76,
+    "share": 0.1583,
+    "share_4w_ago": 0.1222
+   },
+   {
+    "skill": "GCP",
+    "category": "cloud",
+    "postings": 69,
+    "share": 0.1437,
+    "share_4w_ago": 0.1312
+   },
+   {
+    "skill": "TypeScript",
+    "category": "language",
+    "postings": 62,
+    "share": 0.1292,
+    "share_4w_ago": 0.1018
+   },
+   {
+    "skill": "PHP",
+    "category": "language",
+    "postings": 54,
+    "share": 0.1125,
+    "share_4w_ago": 0.1041
+   },
+   {
+    "skill": "PostgreSQL",
+    "category": "data",
+    "postings": 53,
+    "share": 0.1104,
+    "share_4w_ago": 0.0995
+   },
+   {
+    "skill": "C#",
+    "category": "language",
+    "postings": 46,
+    "share": 0.0958,
+    "share_4w_ago": 0.0973
+   },
+   {
+    "skill": "Laravel",
+    "category": "framework",
+    "postings": 46,
+    "share": 0.0958,
+    "share_4w_ago": 0.1131
+   },
+   {
+    "skill": "SQL",
+    "category": "language",
+    "postings": 46,
+    "share": 0.0958,
+    "share_4w_ago": 0.1041
+   },
+   {
+    "skill": "Node.js",
+    "category": "framework",
+    "postings": 43,
+    "share": 0.0896,
+    "share_4w_ago": 0.1109
+   }
+  ],
+  "movers": [
+   {
+    "skill": "LLM",
+    "share": 0.1958,
+    "share_4w_ago": 0.1584,
+    "change": 0.03739999999999999
+   },
+   {
+    "skill": "Docker",
+    "share": 0.1583,
+    "share_4w_ago": 0.1222,
+    "change": 0.03609999999999999
+   },
+   {
+    "skill": "JavaScript",
+    "share": 0.1958,
+    "share_4w_ago": 0.2308,
+    "change": -0.035
+   },
+   {
+    "skill": "AWS",
+    "share": 0.25,
+    "share_4w_ago": 0.2172,
+    "change": 0.032799999999999996
+   },
+   {
+    "skill": "React",
+    "share": 0.1979,
+    "share_4w_ago": 0.1674,
+    "change": 0.0305
+   },
+   {
+    "skill": "TypeScript",
+    "share": 0.1292,
+    "share_4w_ago": 0.1018,
+    "change": 0.027400000000000008
+   }
+  ],
+  "salaries": [
+   {
+    "role_family": "devops and SRE",
+    "with_salary": 106,
+    "p25": 2614.5,
+    "median": 3547.5,
+    "p75": 4447.75
+   },
+   {
+    "role_family": "data science and ML",
+    "with_salary": 108,
+    "p25": 2668.5,
+    "median": 3327.0,
+    "p75": 4481.25
+   },
+   {
+    "role_family": "data engineering",
+    "with_salary": 128,
+    "p25": 2380.0,
+    "median": 3217.5,
+    "p75": 4214.75
+   },
+   {
+    "role_family": "full stack",
+    "with_salary": 159,
+    "p25": 2191.5,
+    "median": 2900.0,
+    "p75": 3468.5
+   },
+   {
+    "role_family": "backend",
+    "with_salary": 258,
+    "p25": 2261.0,
+    "median": 2829.5,
+    "p75": 3614.5
+   },
+   {
+    "role_family": "mobile",
+    "with_salary": 97,
+    "p25": 2149.0,
+    "median": 2722.0,
+    "p75": 3465.0
+   },
+   {
+    "role_family": "frontend",
+    "with_salary": 147,
+    "p25": 2019.5,
+    "median": 2626.0,
+    "p75": 3419.0
+   },
+   {
+    "role_family": "QA",
+    "with_salary": 91,
+    "p25": 1520.0,
+    "median": 2100.0,
+    "p75": 2664.5
+   }
+  ],
+  "salary_window_start": "2026-10-19",
+  "seniority": [
+   {
+    "seniority": "junior",
+    "postings": 98,
+    "median": 1400.0
+   },
+   {
+    "seniority": "mid",
+    "postings": 146,
+    "median": 2509.0
+   },
+   {
+    "seniority": "senior",
+    "postings": 166,
+    "median": 3480.0
+   },
+   {
+    "seniority": "lead",
+    "postings": 38,
+    "median": 4598.0
+   },
+   {
+    "seniority": "unknown",
+    "postings": 32,
+    "median": 2720.0
+   }
+  ],
+  "pipeline": {
+   "raw_rows": 510,
+   "rejected": 3,
+   "reposts": 27
+  },
+  "sources": [
+   "sample"
+  ],
+  "last_day": "2026-12-06"
+ },
+ "2026-11-16": {
+  "week_start": "2026-11-16",
+  "previous_week": "2026-11-09",
+  "this": {
+   "week_start": "2026-11-16",
+   "postings": 456,
+   "companies": 369,
+   "with_salary": 292,
+   "remote_share": 0.4803,
+   "median_salary_usd": 2915.0
+  },
+  "last": {
+   "week_start": "2026-11-09",
+   "postings": 480,
+   "companies": 391,
+   "with_salary": 287,
+   "remote_share": 0.4604,
+   "median_salary_usd": 2805.0
+  },
+  "history": [
+   {
+    "week_start": "2026-09-14",
+    "postings": 377,
+    "companies": 322,
+    "with_salary": 233,
+    "remote_share": 0.4695,
+    "median_salary_usd": 2868.0
+   },
+   {
+    "week_start": "2026-09-21",
+    "postings": 390,
+    "companies": 329,
+    "with_salary": 230,
+    "remote_share": 0.4359,
+    "median_salary_usd": 2829.0
+   },
+   {
+    "week_start": "2026-09-28",
+    "postings": 390,
+    "companies": 311,
+    "with_salary": 249,
+    "remote_share": 0.4231,
+    "median_salary_usd": 2827.0
+   },
+   {
+    "week_start": "2026-10-05",
+    "postings": 419,
+    "companies": 351,
+    "with_salary": 260,
+    "remote_share": 0.4678,
+    "median_salary_usd": 2950.5
+   },
+   {
+    "week_start": "2026-10-12",
+    "postings": 442,
+    "companies": 362,
+    "with_salary": 271,
+    "remote_share": 0.414,
+    "median_salary_usd": 2940.0
+   },
+   {
+    "week_start": "2026-10-19",
+    "postings": 418,
+    "companies": 330,
+    "with_salary": 255,
+    "remote_share": 0.4522,
+    "median_salary_usd": 2905.0
+   },
+   {
+    "week_start": "2026-10-26",
+    "postings": 443,
+    "companies": 346,
+    "with_salary": 281,
+    "remote_share": 0.4582,
+    "median_salary_usd": 2879.0
+   },
+   {
+    "week_start": "2026-11-02",
+    "postings": 430,
+    "companies": 346,
+    "with_salary": 271,
+    "remote_share": 0.4581,
+    "median_salary_usd": 2935.0
+   },
+   {
+    "week_start": "2026-11-09",
+    "postings": 480,
+    "companies": 391,
+    "with_salary": 287,
+    "remote_share": 0.4604,
+    "median_salary_usd": 2805.0
+   },
+   {
+    "week_start": "2026-11-16",
+    "postings": 456,
+    "companies": 369,
+    "with_salary": 292,
+    "remote_share": 0.4803,
+    "median_salary_usd": 2915.0
+   }
+  ],
+  "countries": [
+   {
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "postings": 131,
+    "remote_postings": 56,
+    "median_salary_usd": 2834.0,
+    "postings_prev": 117
+   },
+   {
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "postings": 91,
+    "remote_postings": 49,
+    "median_salary_usd": 3063.0,
+    "postings_prev": 113
+   },
+   {
+    "country_code": "CL",
+    "country_name": "Chile",
+    "postings": 69,
+    "remote_postings": 36,
+    "median_salary_usd": 3127.5,
+    "postings_prev": 75
+   },
+   {
+    "country_code": "CO",
+    "country_name": "Colombia",
+    "postings": 65,
+    "remote_postings": 30,
+    "median_salary_usd": 2507.0,
+    "postings_prev": 74
+   },
+   {
+    "country_code": "AR",
+    "country_name": "Argentina",
+    "postings": 49,
+    "remote_postings": 20,
+    "median_salary_usd": 2855.0,
+    "postings_prev": 47
+   },
+   {
+    "country_code": "UY",
+    "country_name": "Uruguay",
+    "postings": 18,
+    "remote_postings": 12,
+    "median_salary_usd": 3031.5,
+    "postings_prev": 16
+   },
+   {
+    "country_code": "PE",
+    "country_name": "Peru",
+    "postings": 16,
+    "remote_postings": 10,
+    "median_salary_usd": 3098.0,
+    "postings_prev": 20
+   },
+   {
+    "country_code": "CR",
+    "country_name": "Costa Rica",
+    "postings": 9,
+    "remote_postings": 4,
+    "median_salary_usd": 3071.5,
+    "postings_prev": 10
+   },
+   {
+    "country_code": "EC",
+    "country_name": "Ecuador",
+    "postings": 8,
+    "remote_postings": 2,
+    "median_salary_usd": 3065.0,
+    "postings_prev": 8
+   }
+  ],
+  "skills": [
+   {
+    "skill": "Python",
+    "category": "language",
+    "postings": 135,
+    "share": 0.2961,
+    "share_4w_ago": 0.299
+   },
+   {
+    "skill": "AWS",
+    "category": "cloud",
+    "postings": 107,
+    "share": 0.2346,
+    "share_4w_ago": 0.2105
+   },
+   {
+    "skill": "JavaScript",
+    "category": "language",
+    "postings": 103,
+    "share": 0.2259,
+    "share_4w_ago": 0.2392
+   },
+   {
+    "skill": "LLM",
+    "category": "AI",
+    "postings": 96,
+    "share": 0.2105,
+    "share_4w_ago": 0.1483
+   },
+   {
+    "skill": "Java",
+    "category": "language",
+    "postings": 90,
+    "share": 0.1974,
+    "share_4w_ago": 0.1962
+   },
+   {
+    "skill": "React",
+    "category": "framework",
+    "postings": 85,
+    "share": 0.1864,
+    "share_4w_ago": 0.1938
+   },
+   {
+    "skill": "Docker",
+    "category": "tool",
+    "postings": 61,
+    "share": 0.1338,
+    "share_4w_ago": 0.1507
+   },
+   {
+    "skill": "GCP",
+    "category": "cloud",
+    "postings": 59,
+    "share": 0.1294,
+    "share_4w_ago": 0.1077
+   },
+   {
+    "skill": "PHP",
+    "category": "language",
+    "postings": 48,
+    "share": 0.1053,
+    "share_4w_ago": 0.11
+   },
+   {
+    "skill": "Laravel",
+    "category": "framework",
+    "postings": 47,
+    "share": 0.1031,
+    "share_4w_ago": 0.1029
+   },
+   {
+    "skill": "C#",
+    "category": "language",
+    "postings": 43,
+    "share": 0.0943,
+    "share_4w_ago": 0.11
+   },
+   {
+    "skill": "PostgreSQL",
+    "category": "data",
+    "postings": 42,
+    "share": 0.0921,
+    "share_4w_ago": 0.11
+   },
+   {
+    "skill": "Node.js",
+    "category": "framework",
+    "postings": 40,
+    "share": 0.0877,
+    "share_4w_ago": 0.1005
+   },
+   {
+    "skill": "TypeScript",
+    "category": "language",
+    "postings": 38,
+    "share": 0.0833,
+    "share_4w_ago": 0.1029
+   },
+   {
+    "skill": "Azure",
+    "category": "cloud",
+    "postings": 37,
+    "share": 0.0811,
+    "share_4w_ago": 0.0909
+   }
+  ],
+  "movers": [
+   {
+    "skill": "LLM",
+    "share": 0.2105,
+    "share_4w_ago": 0.1483,
+    "change": 0.062200000000000005
+   },
+   {
+    "skill": "AWS",
+    "share": 0.2346,
+    "share_4w_ago": 0.2105,
+    "change": 0.02410000000000001
+   },
+   {
+    "skill": "Kotlin",
+    "share": 0.068,
+    "share_4w_ago": 0.0455,
+    "change": 0.022500000000000006
+   },
+   {
+    "skill": "GCP",
+    "share": 0.1294,
+    "share_4w_ago": 0.1077,
+    "change": 0.021699999999999983
+   },
+   {
+    "skill": "TypeScript",
+    "share": 0.0833,
+    "share_4w_ago": 0.1029,
+    "change": -0.019600000000000006
+   },
+   {
+    "skill": "Ruby",
+    "share": 0.0548,
+    "share_4w_ago": 0.0742,
+    "change": -0.0194
+   }
+  ],
+  "salaries": [
+   {
+    "role_family": "data engineering",
+    "with_salary": 125,
+    "p25": 2363.0,
+    "median": 3287.0,
+    "p75": 4213.0
+   },
+   {
+    "role_family": "data science and ML",
+    "with_salary": 113,
+    "p25": 2556.0,
+    "median": 3277.0,
+    "p75": 4207.0
+   },
+   {
+    "role_family": "devops and SRE",
+    "with_salary": 124,
+    "p25": 2645.5,
+    "median": 3267.5,
+    "p75": 4333.5
+   },
+   {
+    "role_family": "backend",
+    "with_salary": 273,
+    "p25": 2260.0,
+    "median": 2835.0,
+    "p75": 3622.0
+   },
+   {
+    "role_family": "full stack",
+    "with_salary": 149,
+    "p25": 2216.0,
+    "median": 2820.0,
+    "p75": 3415.0
+   },
+   {
+    "role_family": "mobile",
+    "with_salary": 97,
+    "p25": 2051.0,
+    "median": 2750.0,
+    "p75": 3455.0
+   },
+   {
+    "role_family": "frontend",
+    "with_salary": 158,
+    "p25": 2019.25,
+    "median": 2612.0,
+    "p75": 3453.75
+   },
+   {
+    "role_family": "QA",
+    "with_salary": 92,
+    "p25": 1573.5,
+    "median": 2029.0,
+    "p75": 2760.0
+   }
+  ],
+  "salary_window_start": "2026-10-26",
+  "seniority": [
+   {
+    "seniority": "junior",
+    "postings": 73,
+    "median": 1333.0
+   },
+   {
+    "seniority": "mid",
+    "postings": 147,
+    "median": 2519.0
+   },
+   {
+    "seniority": "senior",
+    "postings": 161,
+    "median": 3611.5
+   },
+   {
+    "seniority": "lead",
+    "postings": 37,
+    "median": 4577.0
+   },
+   {
+    "seniority": "unknown",
+    "postings": 38,
+    "median": 2939.5
+   }
+  ],
+  "pipeline": {
+   "raw_rows": 494,
+   "rejected": 10,
+   "reposts": 28
+  },
+  "sources": [
+   "sample"
+  ],
+  "last_day": "2026-12-06"
+ },
+ "2026-11-23": {
+  "week_start": "2026-11-23",
+  "previous_week": "2026-11-16",
+  "this": {
+   "week_start": "2026-11-23",
+   "postings": 485,
+   "companies": 378,
+   "with_salary": 313,
+   "remote_share": 0.4784,
+   "median_salary_usd": 2980.0
+  },
+  "last": {
+   "week_start": "2026-11-16",
+   "postings": 456,
+   "companies": 369,
+   "with_salary": 292,
+   "remote_share": 0.4803,
+   "median_salary_usd": 2915.0
+  },
+  "history": [
+   {
+    "week_start": "2026-09-14",
+    "postings": 377,
+    "companies": 322,
+    "with_salary": 233,
+    "remote_share": 0.4695,
+    "median_salary_usd": 2868.0
+   },
+   {
+    "week_start": "2026-09-21",
+    "postings": 390,
+    "companies": 329,
+    "with_salary": 230,
+    "remote_share": 0.4359,
+    "median_salary_usd": 2829.0
+   },
+   {
+    "week_start": "2026-09-28",
+    "postings": 390,
+    "companies": 311,
+    "with_salary": 249,
+    "remote_share": 0.4231,
+    "median_salary_usd": 2827.0
+   },
+   {
+    "week_start": "2026-10-05",
+    "postings": 419,
+    "companies": 351,
+    "with_salary": 260,
+    "remote_share": 0.4678,
+    "median_salary_usd": 2950.5
+   },
+   {
+    "week_start": "2026-10-12",
+    "postings": 442,
+    "companies": 362,
+    "with_salary": 271,
+    "remote_share": 0.414,
+    "median_salary_usd": 2940.0
+   },
+   {
+    "week_start": "2026-10-19",
+    "postings": 418,
+    "companies": 330,
+    "with_salary": 255,
+    "remote_share": 0.4522,
+    "median_salary_usd": 2905.0
+   },
+   {
+    "week_start": "2026-10-26",
+    "postings": 443,
+    "companies": 346,
+    "with_salary": 281,
+    "remote_share": 0.4582,
+    "median_salary_usd": 2879.0
+   },
+   {
+    "week_start": "2026-11-02",
+    "postings": 430,
+    "companies": 346,
+    "with_salary": 271,
+    "remote_share": 0.4581,
+    "median_salary_usd": 2935.0
+   },
+   {
+    "week_start": "2026-11-09",
+    "postings": 480,
+    "companies": 391,
+    "with_salary": 287,
+    "remote_share": 0.4604,
+    "median_salary_usd": 2805.0
+   },
+   {
+    "week_start": "2026-11-16",
+    "postings": 456,
+    "companies": 369,
+    "with_salary": 292,
+    "remote_share": 0.4803,
+    "median_salary_usd": 2915.0
+   },
+   {
+    "week_start": "2026-11-23",
+    "postings": 485,
+    "companies": 378,
+    "with_salary": 313,
+    "remote_share": 0.4784,
+    "median_salary_usd": 2980.0
+   }
+  ],
+  "countries": [
+   {
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "postings": 116,
+    "remote_postings": 53,
+    "median_salary_usd": 3030.0,
+    "postings_prev": 131
+   },
+   {
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "postings": 101,
+    "remote_postings": 51,
+    "median_salary_usd": 2864.0,
+    "postings_prev": 91
+   },
+   {
+    "country_code": "AR",
+    "country_name": "Argentina",
+    "postings": 65,
+    "remote_postings": 25,
+    "median_salary_usd": 2774.5,
+    "postings_prev": 49
+   },
+   {
+    "country_code": "CL",
+    "country_name": "Chile",
+    "postings": 64,
+    "remote_postings": 31,
+    "median_salary_usd": 3370.5,
+    "postings_prev": 69
+   },
+   {
+    "country_code": "CO",
+    "country_name": "Colombia",
+    "postings": 63,
+    "remote_postings": 30,
+    "median_salary_usd": 3104.0,
+    "postings_prev": 65
+   },
+   {
+    "country_code": "UY",
+    "country_name": "Uruguay",
+    "postings": 33,
+    "remote_postings": 21,
+    "median_salary_usd": 3330.5,
+    "postings_prev": 18
+   },
+   {
+    "country_code": "PE",
+    "country_name": "Peru",
+    "postings": 28,
+    "remote_postings": 13,
+    "median_salary_usd": 2570.0,
+    "postings_prev": 16
+   },
+   {
+    "country_code": "EC",
+    "country_name": "Ecuador",
+    "postings": 8,
+    "remote_postings": 4,
+    "median_salary_usd": 3960.0,
+    "postings_prev": 8
+   },
+   {
+    "country_code": "CR",
+    "country_name": "Costa Rica",
+    "postings": 7,
+    "remote_postings": 4,
+    "median_salary_usd": 3212.0,
+    "postings_prev": 9
+   }
+  ],
+  "skills": [
+   {
+    "skill": "Python",
+    "category": "language",
+    "postings": 136,
+    "share": 0.2804,
+    "share_4w_ago": 0.2731
+   },
+   {
+    "skill": "AWS",
+    "category": "cloud",
+    "postings": 115,
+    "share": 0.2371,
+    "share_4w_ago": 0.2167
+   },
+   {
+    "skill": "LLM",
+    "category": "AI",
+    "postings": 110,
+    "share": 0.2268,
+    "share_4w_ago": 0.1828
+   },
+   {
+    "skill": "JavaScript",
+    "category": "language",
+    "postings": 99,
+    "share": 0.2041,
+    "share_4w_ago": 0.2415
+   },
+   {
+    "skill": "Java",
+    "category": "language",
+    "postings": 85,
+    "share": 0.1753,
+    "share_4w_ago": 0.1716
+   },
+   {
+    "skill": "React",
+    "category": "framework",
+    "postings": 84,
+    "share": 0.1732,
+    "share_4w_ago": 0.1874
+   },
+   {
+    "skill": "Docker",
+    "category": "tool",
+    "postings": 78,
+    "share": 0.1608,
+    "share_4w_ago": 0.1196
+   },
+   {
+    "skill": "PostgreSQL",
+    "category": "data",
+    "postings": 57,
+    "share": 0.1175,
+    "share_4w_ago": 0.1151
+   },
+   {
+    "skill": "GCP",
+    "category": "cloud",
+    "postings": 55,
+    "share": 0.1134,
+    "share_4w_ago": 0.1309
+   },
+   {
+    "skill": "TypeScript",
+    "category": "language",
+    "postings": 53,
+    "share": 0.1093,
+    "share_4w_ago": 0.149
+   },
+   {
+    "skill": "PHP",
+    "category": "language",
+    "postings": 52,
+    "share": 0.1072,
+    "share_4w_ago": 0.1106
+   },
+   {
+    "skill": "Node.js",
+    "category": "framework",
+    "postings": 50,
+    "share": 0.1031,
+    "share_4w_ago": 0.1287
+   },
+   {
+    "skill": "Angular",
+    "category": "framework",
+    "postings": 43,
+    "share": 0.0887,
+    "share_4w_ago": 0.0722
+   },
+   {
+    "skill": "Azure",
+    "category": "cloud",
+    "postings": 43,
+    "share": 0.0887,
+    "share_4w_ago": 0.0903
+   },
+   {
+    "skill": "Laravel",
+    "category": "framework",
+    "postings": 41,
+    "share": 0.0845,
+    "share_4w_ago": 0.088
+   }
+  ],
+  "movers": [
+   {
+    "skill": "LLM",
+    "share": 0.2268,
+    "share_4w_ago": 0.1828,
+    "change": 0.04400000000000001
+   },
+   {
+    "skill": "Docker",
+    "share": 0.1608,
+    "share_4w_ago": 0.1196,
+    "change": 0.0412
+   },
+   {
+    "skill": "TypeScript",
+    "share": 0.1093,
+    "share_4w_ago": 0.149,
+    "change": -0.0397
+   },
+   {
+    "skill": "JavaScript",
+    "share": 0.2041,
+    "share_4w_ago": 0.2415,
+    "change": -0.03739999999999999
+   },
+   {
+    "skill": "C#",
+    "share": 0.0784,
+    "share_4w_ago": 0.1061,
+    "change": -0.027700000000000002
+   },
+   {
+    "skill": "Node.js",
+    "share": 0.1031,
+    "share_4w_ago": 0.1287,
+    "change": -0.02560000000000001
+   }
+  ],
+  "salaries": [
+   {
+    "role_family": "devops and SRE",
+    "with_salary": 130,
+    "p25": 2735.5,
+    "median": 3455.5,
+    "p75": 4376.25
+   },
+   {
+    "role_family": "data engineering",
+    "with_salary": 135,
+    "p25": 2417.5,
+    "median": 3377.0,
+    "p75": 4323.0
+   },
+   {
+    "role_family": "data science and ML",
+    "with_salary": 113,
+    "p25": 2565.0,
+    "median": 3277.0,
+    "p75": 4470.0
+   },
+   {
+    "role_family": "backend",
+    "with_salary": 284,
+    "p25": 2212.25,
+    "median": 2872.0,
+    "p75": 3659.25
+   },
+   {
+    "role_family": "frontend",
+    "with_salary": 161,
+    "p25": 2030.0,
+    "median": 2755.0,
+    "p75": 3443.0
+   },
+   {
+    "role_family": "full stack",
+    "with_salary": 157,
+    "p25": 2230.0,
+    "median": 2675.0,
+    "p75": 3360.0
+   },
+   {
+    "role_family": "mobile",
+    "with_salary": 93,
+    "p25": 1894.0,
+    "median": 2530.0,
+    "p75": 3420.0
+   },
+   {
+    "role_family": "QA",
+    "with_salary": 90,
+    "p25": 1628.5,
+    "median": 2115.0,
+    "p75": 2760.0
+   }
+  ],
+  "salary_window_start": "2026-11-02",
+  "seniority": [
+   {
+    "seniority": "junior",
+    "postings": 79,
+    "median": 1389.0
+   },
+   {
+    "seniority": "mid",
+    "postings": 156,
+    "median": 2527.0
+   },
+   {
+    "seniority": "senior",
+    "postings": 171,
+    "median": 3657.5
+   },
+   {
+    "seniority": "lead",
+    "postings": 36,
+    "median": 4623.0
+   },
+   {
+    "seniority": "unknown",
+    "postings": 43,
+    "median": 3311.0
+   }
+  ],
+  "pipeline": {
+   "raw_rows": 521,
+   "rejected": 4,
+   "reposts": 32
+  },
+  "sources": [
+   "sample"
+  ],
+  "last_day": "2026-12-06"
+ },
+ "2026-11-30": {
+  "week_start": "2026-11-30",
+  "previous_week": "2026-11-23",
+  "this": {
+   "week_start": "2026-11-30",
+   "postings": 483,
+   "companies": 396,
+   "with_salary": 293,
+   "remote_share": 0.4803,
+   "median_salary_usd": 2780.0
+  },
+  "last": {
+   "week_start": "2026-11-23",
+   "postings": 485,
+   "companies": 378,
+   "with_salary": 313,
+   "remote_share": 0.4784,
+   "median_salary_usd": 2980.0
+  },
+  "history": [
+   {
+    "week_start": "2026-09-14",
+    "postings": 377,
+    "companies": 322,
+    "with_salary": 233,
+    "remote_share": 0.4695,
+    "median_salary_usd": 2868.0
+   },
+   {
+    "week_start": "2026-09-21",
+    "postings": 390,
+    "companies": 329,
+    "with_salary": 230,
+    "remote_share": 0.4359,
+    "median_salary_usd": 2829.0
+   },
+   {
+    "week_start": "2026-09-28",
+    "postings": 390,
+    "companies": 311,
+    "with_salary": 249,
+    "remote_share": 0.4231,
+    "median_salary_usd": 2827.0
+   },
+   {
+    "week_start": "2026-10-05",
+    "postings": 419,
+    "companies": 351,
+    "with_salary": 260,
+    "remote_share": 0.4678,
+    "median_salary_usd": 2950.5
+   },
+   {
+    "week_start": "2026-10-12",
+    "postings": 442,
+    "companies": 362,
+    "with_salary": 271,
+    "remote_share": 0.414,
+    "median_salary_usd": 2940.0
+   },
+   {
+    "week_start": "2026-10-19",
+    "postings": 418,
+    "companies": 330,
+    "with_salary": 255,
+    "remote_share": 0.4522,
+    "median_salary_usd": 2905.0
+   },
+   {
+    "week_start": "2026-10-26",
+    "postings": 443,
+    "companies": 346,
+    "with_salary": 281,
+    "remote_share": 0.4582,
+    "median_salary_usd": 2879.0
+   },
+   {
+    "week_start": "2026-11-02",
+    "postings": 430,
+    "companies": 346,
+    "with_salary": 271,
+    "remote_share": 0.4581,
+    "median_salary_usd": 2935.0
+   },
+   {
+    "week_start": "2026-11-09",
+    "postings": 480,
+    "companies": 391,
+    "with_salary": 287,
+    "remote_share": 0.4604,
+    "median_salary_usd": 2805.0
+   },
+   {
+    "week_start": "2026-11-16",
+    "postings": 456,
+    "companies": 369,
+    "with_salary": 292,
+    "remote_share": 0.4803,
+    "median_salary_usd": 2915.0
+   },
+   {
+    "week_start": "2026-11-23",
+    "postings": 485,
+    "companies": 378,
+    "with_salary": 313,
+    "remote_share": 0.4784,
+    "median_salary_usd": 2980.0
+   },
+   {
+    "week_start": "2026-11-30",
+    "postings": 483,
+    "companies": 396,
+    "with_salary": 293,
+    "remote_share": 0.4803,
+    "median_salary_usd": 2780.0
+   }
+  ],
+  "countries": [
+   {
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "postings": 131,
+    "remote_postings": 71,
+    "median_salary_usd": 2780.0,
+    "postings_prev": 116
+   },
+   {
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "postings": 99,
+    "remote_postings": 52,
+    "median_salary_usd": 3127.0,
+    "postings_prev": 101
+   },
+   {
+    "country_code": "CO",
+    "country_name": "Colombia",
+    "postings": 82,
+    "remote_postings": 33,
+    "median_salary_usd": 2310.0,
+    "postings_prev": 63
+   },
+   {
+    "country_code": "CL",
+    "country_name": "Chile",
+    "postings": 70,
+    "remote_postings": 27,
+    "median_salary_usd": 3174.0,
+    "postings_prev": 64
+   },
+   {
+    "country_code": "AR",
+    "country_name": "Argentina",
+    "postings": 48,
+    "remote_postings": 24,
+    "median_salary_usd": 2411.0,
+    "postings_prev": 65
+   },
+   {
+    "country_code": "PE",
+    "country_name": "Peru",
+    "postings": 18,
+    "remote_postings": 8,
+    "median_salary_usd": 2556.5,
+    "postings_prev": 28
+   },
+   {
+    "country_code": "UY",
+    "country_name": "Uruguay",
+    "postings": 17,
+    "remote_postings": 5,
+    "median_salary_usd": 2277.0,
+    "postings_prev": 33
+   },
+   {
+    "country_code": "CR",
+    "country_name": "Costa Rica",
+    "postings": 12,
+    "remote_postings": 8,
+    "median_salary_usd": 3512.5,
+    "postings_prev": 7
+   },
+   {
+    "country_code": "EC",
+    "country_name": "Ecuador",
+    "postings": 6,
+    "remote_postings": 4,
+    "median_salary_usd": 1115.0,
+    "postings_prev": 8
+   }
+  ],
+  "skills": [
+   {
+    "skill": "Python",
+    "category": "language",
+    "postings": 123,
+    "share": 0.2547,
+    "share_4w_ago": 0.2721
+   },
+   {
+    "skill": "JavaScript",
+    "category": "language",
+    "postings": 120,
+    "share": 0.2484,
+    "share_4w_ago": 0.2209
+   },
+   {
+    "skill": "LLM",
+    "category": "AI",
+    "postings": 117,
+    "share": 0.2422,
+    "share_4w_ago": 0.2116
+   },
+   {
+    "skill": "AWS",
+    "category": "cloud",
+    "postings": 112,
+    "share": 0.2319,
+    "share_4w_ago": 0.2721
+   },
+   {
+    "skill": "React",
+    "category": "framework",
+    "postings": 110,
+    "share": 0.2277,
+    "share_4w_ago": 0.1698
+   },
+   {
+    "skill": "Java",
+    "category": "language",
+    "postings": 92,
+    "share": 0.1905,
+    "share_4w_ago": 0.1674
+   },
+   {
+    "skill": "Docker",
+    "category": "tool",
+    "postings": 69,
+    "share": 0.1429,
+    "share_4w_ago": 0.1442
+   },
+   {
+    "skill": "TypeScript",
+    "category": "language",
+    "postings": 59,
+    "share": 0.1222,
+    "share_4w_ago": 0.1558
+   },
+   {
+    "skill": "Node.js",
+    "category": "framework",
+    "postings": 53,
+    "share": 0.1097,
+    "share_4w_ago": 0.0977
+   },
+   {
+    "skill": "GCP",
+    "category": "cloud",
+    "postings": 50,
+    "share": 0.1035,
+    "share_4w_ago": 0.1419
+   },
+   {
+    "skill": "Laravel",
+    "category": "framework",
+    "postings": 50,
+    "share": 0.1035,
+    "share_4w_ago": 0.1209
+   },
+   {
+    "skill": "PHP",
+    "category": "language",
+    "postings": 50,
+    "share": 0.1035,
+    "share_4w_ago": 0.1093
+   },
+   {
+    "skill": "SQL",
+    "category": "language",
+    "postings": 43,
+    "share": 0.089,
+    "share_4w_ago": 0.0581
+   },
+   {
+    "skill": "C#",
+    "category": "language",
+    "postings": 40,
+    "share": 0.0828,
+    "share_4w_ago": 0.093
+   },
+   {
+    "skill": "PostgreSQL",
+    "category": "data",
+    "postings": 38,
+    "share": 0.0787,
+    "share_4w_ago": 0.0953
+   }
+  ],
+  "movers": [
+   {
+    "skill": "React",
+    "share": 0.2277,
+    "share_4w_ago": 0.1698,
+    "change": 0.05790000000000001
+   },
+   {
+    "skill": "AWS",
+    "share": 0.2319,
+    "share_4w_ago": 0.2721,
+    "change": -0.040200000000000014
+   },
+   {
+    "skill": "GCP",
+    "share": 0.1035,
+    "share_4w_ago": 0.1419,
+    "change": -0.038400000000000004
+   },
+   {
+    "skill": "jQuery",
+    "share": 0.0497,
+    "share_4w_ago": 0.0837,
+    "change": -0.033999999999999996
+   },
+   {
+    "skill": "TypeScript",
+    "share": 0.1222,
+    "share_4w_ago": 0.1558,
+    "change": -0.03359999999999999
+   },
+   {
+    "skill": "SQL",
+    "share": 0.089,
+    "share_4w_ago": 0.0581,
+    "change": 0.030899999999999997
+   }
+  ],
+  "salaries": [
+   {
+    "role_family": "data engineering",
+    "with_salary": 140,
+    "p25": 2417.75,
+    "median": 3304.5,
+    "p75": 4186.25
+   },
+   {
+    "role_family": "devops and SRE",
+    "with_salary": 133,
+    "p25": 2713.0,
+    "median": 3285.0,
+    "p75": 4122.0
+   },
+   {
+    "role_family": "data science and ML",
+    "with_salary": 117,
+    "p25": 2411.0,
+    "median": 3225.0,
+    "p75": 4419.0
+   },
+   {
+    "role_family": "backend",
+    "with_salary": 283,
+    "p25": 2151.5,
+    "median": 2848.0,
+    "p75": 3652.5
+   },
+   {
+    "role_family": "full stack",
+    "with_salary": 163,
+    "p25": 2242.0,
+    "median": 2675.0,
+    "p75": 3440.0
+   },
+   {
+    "role_family": "frontend",
+    "with_salary": 169,
+    "p25": 1980.0,
+    "median": 2575.0,
+    "p75": 3354.0
+   },
+   {
+    "role_family": "mobile",
+    "with_salary": 96,
+    "p25": 1923.25,
+    "median": 2550.0,
+    "p75": 3378.75
+   },
+   {
+    "role_family": "QA",
+    "with_salary": 84,
+    "p25": 1688.75,
+    "median": 2095.0,
+    "p75": 2753.75
+   }
+  ],
+  "salary_window_start": "2026-11-09",
+  "seniority": [
+   {
+    "seniority": "junior",
+    "postings": 77,
+    "median": 1378.5
+   },
+   {
+    "seniority": "mid",
+    "postings": 158,
+    "median": 2470.0
+   },
+   {
+    "seniority": "senior",
+    "postings": 166,
+    "median": 3622.0
+   },
+   {
+    "seniority": "lead",
+    "postings": 44,
+    "median": 5080.0
+   },
+   {
+    "seniority": "unknown",
+    "postings": 38,
+    "median": 2232.0
+   }
+  ],
+  "pipeline": {
+   "raw_rows": 523,
+   "rejected": 5,
+   "reposts": 35
+  },
+  "sources": [
+   "sample"
+  ],
+  "last_day": "2026-12-06"
+ }
+}

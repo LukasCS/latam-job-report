@@ -34,6 +34,15 @@ grep -q "Synthetic data." "$WORK/site/index.html"
 grep -q "Week of November 30, 2026" "$WORK/site/index.html"
 ok "report: 12 week pages, latest is the week of Nov 30, synthetic-data banner present"
 
+real=$(JOBREPORT_DATA="$WORK/real" "$PY" -m jobreport backfill --start 2026-09-14 --end 2026-12-10 \
+  --source getonbrd --input snapshots/getonbrd-2026-12-11.jsonl 2>/dev/null)
+echo "   $real"
+echo "$real" | grep -q "loaded 88 days" || { echo "the Get on Board snapshot did not load"; exit 1; }
+JOBREPORT_DATA="$WORK/real" "$PY" -m jobreport report --site "$WORK/real-site" 2>/dev/null | grep -q "wrote 12 weekly pages"
+grep -q "Real postings" "$WORK/real-site/index.html"
+grep -q "Week of November 30, 2026" "$WORK/real-site/index.html"
+ok "the committed Get on Board snapshot passes every data-quality check; 12 week pages with the real-data banner"
+
 printf '{"source":"file","source_id":"X","title":"Dev","company":"A","country":"Chile","published_at":"2027-01-01T00:00:00Z"}\n' >"$WORK/future.jsonl"
 set +e
 "$PY" -m jobreport run --date 2026-12-08 --source file --input "$WORK/future.jsonl" >/dev/null 2>"$WORK/gate.log"

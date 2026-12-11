@@ -7,9 +7,10 @@ In Docker (python:3.13-slim, limited to 4 CPUs) on a copy of the project:
    (2026-09-14 to 2026-12-06), one more day (2026-12-07) and the report. The row counts of the README table are read
    from the warehouse after the first run.
 2. tools/check.sh (unit tests plus the whole pipeline on a fresh folder), timed.
-3. The report is built again and compared with the committed docs/ (the demo page).
-In Chrome: the report page shows the synthetic-data banner and the latest week, a week page opens from it, and the
-LLM and jQuery shares of the first and last week are read from the page.
+3. The real report is built again from the committed Get on Board snapshot and compared with docs/, and the sample
+   report with docs/sample/.
+In Chrome: the real report shows its banner and the latest week and a week page opens from it; the sample report
+shows the synthetic-data banner, and the LLM and jQuery shares of its first and last week are read from the page.
 
 Needs Docker, Playwright and Chrome. Exit code 1 when a check fails.
 """
@@ -48,6 +49,24 @@ for skill in ('LLM', 'jQuery'):
 print('duckdb', duckdb.__version__)
 """
 
+SNAPSHOT = "snapshots/getonbrd-2026-12-11.jsonl"
+REAL_COUNTS = """
+import duckdb
+c = duckdb.connect('/tmp/r/warehouse.duckdb', read_only=True)
+for name, q in [
+    ('raw rows', 'select count(*) from raw.postings'),
+    ('rejected', 'select count(*) from core.rejected'),
+    ('rejected as outside the 9 countries', "select count(*) from core.rejected where reason like 'unknown country%'"),
+    ('reposts', 'select count(*) from core.reposts'),
+    ('distinct postings', 'select count(*) from core.postings'),
+    ('postings with a salary', 'select count(salary_mid_usd) from core.postings'),
+    ('postings in Chile', "select count(*) from core.postings where country_code = 'CL'"),
+    ('median monthly salary, USD', 'select median(salary_mid_usd) from core.postings'),
+    ('top 5 skills', "select string_agg(skill || ' ' || n, ', ' order by n desc, skill) from (select skill, count(*) n from core.posting_skills join core.postings using (posting_id) group by 1 order by 2 desc, 1 limit 5)"),
+]:
+    print('real', name, '=', c.execute(q).fetchone()[0])
+"""
+
 
 def check(name, good, detail=""):
     results.append(bool(good))
@@ -72,9 +91,14 @@ def main():
               " && pip install -q -r requirements.txt 2>&1 | tail -1; python --version; export JOBREPORT_DATA=/tmp/d; "
               + runs +
               " echo '== check'; s=$(date +%s.%N); bash tools/check.sh 2>&1; echo \"check exit $? in $(echo \"$(date +%s.%N) - $s\" | bc 2>/dev/null || python -c \"print(round($(date +%s.%N)-$s,1))\") s\";"
-              " echo '== demo'; rm -rf /tmp/d /out/site; python -m jobreport backfill --start 2026-09-14 --end 2026-12-06 >/dev/null 2>&1;"
-              " python -m jobreport report --site /out/site >/dev/null 2>&1; diff -r /src/docs /out/site | grep -v '\\.png' | head -20; echo '== end'")
-    ran = subprocess.run(["docker", "run", "--rm", "--cpus=4", "-e", "COUNTS=" + COUNTS, "-v", f"{ROOT}:/src:ro", "-v", f"{out}:/out",
+              " echo '== real'; rm -rf /tmp/r /out/site; JOBREPORT_DATA=/tmp/r python -m jobreport backfill --start 2026-09-14"
+              f" --end 2026-12-10 --source getonbrd --input {SNAPSHOT} 2>&1 | sed 's/^/real: /';"
+              " python -c \"$REAL_COUNTS\"; JOBREPORT_DATA=/tmp/r python -m jobreport report --site /out/site >/dev/null 2>&1;"
+              " diff -r -x sample -x '*.png' /src/docs /out/site | head -20;"
+              " echo '== demo'; rm -rf /tmp/d; python -m jobreport backfill --start 2026-09-14 --end 2026-12-06 >/dev/null 2>&1;"
+              " python -m jobreport report --site /out/site/sample >/dev/null 2>&1; diff -r /src/docs/sample /out/site/sample | head -20; echo '== end'")
+    ran = subprocess.run(["docker", "run", "--rm", "--cpus=4", "-e", "COUNTS=" + COUNTS, "-e", "REAL_COUNTS=" + REAL_COUNTS,
+                          "-v", f"{ROOT}:/src:ro", "-v", f"{out}:/out",
                           "-v", "jobreport-pip:/root/.cache/pip", "python:3.13-slim", "bash", "-c", script], capture_output=True, timeout=1800)
     said = ran.stdout.decode("utf-8", "replace") + ran.stderr.decode("utf-8", "replace")
     print("     " + (re.search(r"Python \S+", said) or re.search(r"$", said)).group(0) + ", "
@@ -93,8 +117,17 @@ def main():
           ((re.findall(r"all \d+ checks passed", said) or [""])[-1]) + "; "
           + (re.search(r"Ran \d+ tests", said) or re.search(r"$", said)).group(0) + "; "
           + (re.search(r"check exit \d+ in (\S+) s", said) or re.search(r"()$", said)).group(1) + " s")
+    real = re.search(r"^real: loaded (\d+) days: (.*)$", said, re.M)
+    check("the Get on Board snapshot: 88 days load and pass every data-quality check", real is not None and real.group(1) == "88",
+          real.group(2) if real else said[said.find("== real"):][:800])
+    for name, n in re.findall(r"^real (.+?) = (.+)$", said, re.M):
+        print(f"     real data, {name}: {n}")
+    real_diff = said[said.find("== real"):said.find("== demo")].splitlines()
+    real_diff = [line for line in real_diff[1:] if not line.startswith(("real", "took"))]
+    check("the real report built again from the committed snapshot matches docs/", "== demo" in said and not real_diff,
+          "\n".join(real_diff)[:600])
     demo = said[said.find("== demo") + 7:said.find("== end")].strip()
-    check("the report built again matches the committed demo page in docs/", "== end" in said and not demo, demo[:600])
+    check("the sample report built again matches the committed demo page in docs/sample/", "== end" in said and not demo, demo[:600])
 
     site = out / "site"
     if not (site / "index.html").exists():
@@ -109,11 +142,19 @@ def main():
                 page = browser.new_page(viewport={"width": 1200, "height": 900})
                 page.on("pageerror", lambda e: problems.append(str(e)))
                 page.on("requestfailed", lambda r: problems.append(f"failed {r.url}"))
-                page.goto(f"http://127.0.0.1:{server.server_address[1]}/")
+                base = f"http://127.0.0.1:{server.server_address[1]}"
+                page.goto(base + "/")
                 text = page.inner_text("body")
-                check("the report shows the synthetic-data banner and the week of November 30, 2026",
-                      "Synthetic data." in text and "Week of November 30, 2026" in text)
+                check("the real report shows the Get on Board banner and the week of November 30, 2026",
+                      "Real postings" in text and "Week of November 30, 2026" in text)
                 page.screenshot(path=ROOT / "docs" / "report.png", full_page=True)
+                page.click("a[href='weeks/2026-10-05.html']")
+                page.wait_for_load_state()
+                check("a week page of the real report opens from it", "October 05, 2026" in page.inner_text("body"), page.url)
+                page.goto(base + "/sample/")
+                text = page.inner_text("body")
+                check("the sample report in sample/ shows the synthetic-data banner and the week of November 30, 2026",
+                      "Synthetic data." in text and "Week of November 30, 2026" in text)
                 share = ("(s) => { const r = [...document.querySelectorAll('tr')].find((t) => t.cells[0] && t.cells[0].textContent.trim() === s);"
                          " return r ? [...r.cells].map((c) => c.textContent.trim()).find((t) => t.endsWith('%')) : null; }")
                 last = {s: page.evaluate(share, s) for s in ("LLM", "jQuery")}

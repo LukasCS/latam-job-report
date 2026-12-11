@@ -11,7 +11,7 @@ from pathlib import Path
 import duckdb
 
 from jobreport import __main__ as cli
-from jobreport import pipeline, report, sample
+from jobreport import getonbrd, pipeline, report, sample
 
 DAY = date(2026, 10, 7)
 
@@ -167,6 +167,58 @@ class BackfillAndReportTest(Base):
         page = report.render(data, [date(2026, 10, 5)])
         self.assertNotIn("<b>x</b>", page)
         self.assertIn("&lt;b&gt;x&lt;/b&gt;", page)
+
+
+def api_job(**over):
+    """One job as the Get on Board API answers it (fields trimmed to the ones read)."""
+    a = {"title": "Semi Senior Backend Developer", "remote": True, "remote_modality": "remote_local",
+         "countries": ["Remote"], "min_salary": 2300, "max_salary": 2500, "published_at": 1796928223,
+         "description": "<p>long text</p>",
+         "company": {"data": {"attributes": {"name": "Acme SpA", "country": "CL"}}},
+         "seniority": {"data": {"attributes": {"locale_key": "semi_senior"}}},
+         "tags": {"data": [{"attributes": {"name": "Go"}}, {"attributes": {"name": "AWS"}}]}}
+    a.update(over)
+    return {"id": "backend-acme-remote", "type": "job", "attributes": a}
+
+
+class GetOnBoard(Base):
+    def test_api_job_becomes_a_raw_posting(self):
+        p = getonbrd.to_raw(api_job())
+        self.assertEqual(p["source_id"], "backend-acme-remote")
+        self.assertEqual(p["country"], "CL")  # "Remote" only: the company's country
+        self.assertEqual((p["remote"], p["seniority"]), ("remote", "semi senior"))
+        self.assertEqual(p["salary"], {"min": 2300, "max": 2500, "currency": "USD", "period": "month"})
+        self.assertEqual(p["tags"], ["Go", "AWS"])
+        self.assertEqual(p["description_html"], "")  # posting texts are not kept
+        self.assertEqual(p["published_at"], "2026-12-10T18:43:43Z")
+        self.assertEqual(p["url"], "https://www.getonbrd.com/jobs/backend-acme-remote")
+
+    def test_named_country_wins_and_missing_salary_stays_empty(self):
+        p = getonbrd.to_raw(api_job(countries=["Remote", "Peru"], min_salary=None, max_salary=None,
+                                    remote_modality="no_remote", remote=False))
+        self.assertEqual((p["country"], p["salary"], p["remote"]), ("Peru", None, "onsite"))
+
+    def test_snapshot_feeds_the_pipeline_day_by_day(self):
+        snap = Path(self.dir) / "snap.jsonl"
+        jobs = [api_job(), {**api_job(), "id": "other"}, api_job(title="Data Engineer", published_at=1796928223 - 86400)]
+        jobs[2]["id"] = "older"
+        getonbrd.write_snapshot(snap, [getonbrd.to_raw(j) for j in jobs])
+        days, counts = pipeline.backfill(date(2026, 12, 9), date(2026, 12, 10), "getonbrd", self.dir, snap)
+        self.assertEqual((days, counts["raw.postings"], counts["core.postings"]), (2, 3, 2))  # "other" is a repost
+        con = duckdb.connect(str(Path(self.dir) / "warehouse.duckdb"))
+        try:
+            data = report.collect(con, date(2026, 12, 7))
+        finally:
+            con.close()
+        data["sources"], data["last_day"] = ["getonbrd"], date(2026, 12, 10)
+        page = report.render(data, [date(2026, 12, 7)])
+        self.assertIn("Real postings", page)
+        self.assertNotIn("Synthetic data.", page)
+        Balanced().check(page)
+
+    def test_getonbrd_needs_a_snapshot(self):
+        with self.assertRaises(ValueError):
+            pipeline.extract(DAY, "getonbrd", None, self.dir)
 
 
 class Balanced(HTMLParser):
