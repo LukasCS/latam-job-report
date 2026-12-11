@@ -1,0 +1,43 @@
+# Runs the pipeline for the last 12 full weeks and publishes the report with GitHub Pages.
+# The sample source is used here; see the README for plugging in a real source.
+# Started by hand (Actions > weekly report > Run workflow). The Monday schedule is switched off: remove the
+# "#" in front of the two schedule lines to run it every Monday at 09:00 UTC.
+name: weekly report
+on:
+  # schedule:
+  #   - cron: "0 9 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+      - name: Pipeline for the last 12 full weeks
+        run: |
+          end=$(date -d "last sunday" +%F)
+          start=$(date -d "$end -83 days" +%F)
+          python -m jobreport backfill --start "$start" --end "$end"
+          python -m jobreport report --site site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
