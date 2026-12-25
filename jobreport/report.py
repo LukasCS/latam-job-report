@@ -27,6 +27,7 @@ th{background:#fafbfc;font-weight:600}td.n{text-align:right;font-variant-numeric
 .bar{display:inline-block;height:10px;background:#3b6fd6;border-radius:2px;vertical-align:middle}
 svg text{font:12px system-ui,sans-serif;fill:#5b6472}
 nav a{margin-right:10px}footer{margin-top:40px;color:#5b6472;font-size:13px}
+@media(max-width:640px){table{display:block;overflow-x:auto}}
 """
 
 
